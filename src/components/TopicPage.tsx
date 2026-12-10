@@ -1,5 +1,6 @@
 import { useTranslations, useLocale } from 'next-intl';
 import { getTopic, RELATED_TOPICS, type TopicContent } from '@/content/topics';
+import { googlePlace, nearbyPath, nearbyPlaces, nearbyRoot, visitCopy } from '@/content/nearby';
 import type { TopicSlug } from '@/i18n/routing';
 import { ATTRACTION, localPath, type Locale } from '@/config/site';
 
@@ -16,8 +17,34 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
   const locale = useLocale() as Locale;
   const tHeader = useTranslations('header');
   const tMap = useTranslations('mapSection');
+  const tGallery = useTranslations('gallery');
   const content: TopicContent = getTopic(slug, locale);
   const related = RELATED_TOPICS[slug];
+  const nearby = slug === 'nearby-attractions';
+  const copy = visitCopy[locale];
+  const query = {
+    kinnekswiss: 'Kinnekswiss, Parc municipal, Luxembourg',
+    picnic: 'Kinnekswiss, Parc municipal, Luxembourg',
+    playground: 'Pirate Ship Playground, Avenue Monterey, Luxembourg',
+    events: 'Kinnekswiss, Parc municipal, Luxembourg',
+    'how-to-get-there': 'Parc municipal de Luxembourg, Boulevard Joseph II',
+    'nearby-attractions': 'Parc municipal de Luxembourg, Boulevard Joseph II',
+  }[slug];
+  const map = googlePlace(query);
+  const photoNumber = {
+    kinnekswiss: 3,
+    picnic: 3,
+    playground: null,
+    events: 3,
+    'how-to-get-there': 9,
+    'nearby-attractions': 7,
+  }[slug];
+  const parkRating = new Intl.NumberFormat(locale, {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  }).format(ATTRACTION.googleRating);
+  const parkReviewCount = new Intl.NumberFormat(locale).format(ATTRACTION.googleReviewCount);
+  const ratingMonth = new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date('2026-10-01'));
 
   return (
     <>
@@ -49,6 +76,40 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
               {paragraph}
             </p>
           ))}
+
+          {photoNumber && (
+            <figure className="my-8">
+              <img src={`/gallery/images%20(${photoNumber}).jpg`} alt={tGallery(`captions.${photoNumber - 1}`)} loading="lazy" className="w-full max-h-96 object-cover rounded-xl" />
+              <figcaption className="mt-2 text-xs" style={{ color: 'var(--text-muted)' }}>{tGallery(`captions.${photoNumber - 1}`)}</figcaption>
+            </figure>
+          )}
+
+          {nearby ? (
+            <section className="my-10">
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-4" style={{ color: 'var(--text-primary)' }}>{copy.directory}</h2>
+              <ul className="grid gap-3 sm:grid-cols-2">
+                {nearbyPlaces.map((place) => (
+                  <li key={place.slug}>
+                    <a href={localPath(locale, nearbyPath(place.slug))} className="block rounded-xl p-4 font-medium hover:underline" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)', border: '1px solid var(--border-color)' }}>
+                      {place.names[locale]}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : (
+            <section className="my-8 space-y-2" style={{ color: 'var(--text-secondary)' }}>
+              <h2 className="font-display text-2xl font-semibold" style={{ color: 'var(--text-primary)' }}>{copy.about}</h2>
+              <p><a href="https://www.vdl.lu/en/visiting/leisure-and-nature-activities/service-parcs" className="underline">{copy.parkTeam}</a></p>
+              <p>{copy.parkTravel}</p>
+              {slug !== 'playground' && (
+                <p className="text-sm">
+                  <a href={ATTRACTION.mapsUrl} className="underline">{ATTRACTION.name}</a> · {parkRating}/5 ({parkReviewCount}) · Google Maps · {ratingMonth}
+                </p>
+              )}
+              <p><a href={map.link} className="underline">{copy.reviews}</a></p>
+            </section>
+          )}
 
           <dl
             className="grid sm:grid-cols-2 gap-4 my-10 p-6 rounded-xl"
@@ -123,19 +184,19 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
               style={{ border: '1px solid var(--map-border)' }}
             >
               <iframe
-                src={ATTRACTION.embedUrl}
+                src={map.embed}
                 width="100%"
                 height="360"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title={`${ATTRACTION.name} — map`}
+                title={`${content.hero.title} · ${copy.maps}`}
               />
             </div>
             <div className="mt-4 flex flex-wrap items-center gap-4">
               <a
-                href={ATTRACTION.mapsUrl}
+                href={map.link}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm font-medium hover:underline"
@@ -144,7 +205,7 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
                 {tMap('openMaps')}
               </a>
               <span className="text-xs" style={{ color: 'var(--text-muted)' }}>
-                {ATTRACTION.fullAddress} · {ATTRACTION.plusCode}
+                {query}
               </span>
             </div>
           </section>
@@ -166,6 +227,10 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
               ))}
             </div>
           </section>
+
+          {!nearby && (
+            <p className="mb-5"><a href={localPath(locale, nearbyRoot)} className="underline" style={{ color: 'var(--accent)' }}>{copy.directory}</a></p>
+          )}
 
           <a
             href={localPath(locale, '/')}

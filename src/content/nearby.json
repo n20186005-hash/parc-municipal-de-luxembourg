@@ -1,0 +1,684 @@
+[
+  {
+    "slug": "villa-vauban",
+    "names": {
+      "en": "Villa Vauban",
+      "fr": "Villa Vauban",
+      "de": "Villa Vauban"
+    },
+    "kind": "museum",
+    "area": "upper",
+    "address": "18, avenue Émile Reuter",
+    "source": "https://www.luxembourg-city.com/en/place/museum/villa-vauban-luxembourg-city-art-museum-luxembourg",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/9f52b310-29bc-11eb-aeb0-734729d4471f.jpg",
+    "operator": "Ville de Luxembourg",
+    "website": "https://villavauban.lu/en/the-museum/general-informations/",
+    "description": {
+      "en": "Enter from avenue Émile Reuter and start with the nineteenth-century villa, then compare its rooms with the contemporary extension. The garden offers a quieter pause after the galleries.",
+      "fr": "Entrez par l’avenue Émile Reuter et commencez par la villa du XIXe siècle, avant de comparer ses salles à l’extension contemporaine. Le jardin offre une pause après les galeries.",
+      "de": "Gehen Sie von der Avenue Émile Reuter zuerst in die Villa aus dem 19. Jahrhundert und vergleichen Sie ihre Räume mit dem modernen Anbau. Nach den Galerien bietet der Garten eine ruhige Pause."
+    },
+    "details": {
+      "hours": {
+        "en": "10:00–18:00, Friday until 21:00, closed Tuesday.",
+        "fr": "10 h–18 h, vendredi jusqu’à 21 h, fermé le mardi.",
+        "de": "10–18 Uhr, freitags bis 21 Uhr, dienstags geschlossen."
+      },
+      "ticket": {
+        "en": "Adults €5. Free Friday from 18:00 to 21:00.",
+        "fr": "Adultes 5 €. Gratuit le vendredi de 18 h à 21 h.",
+        "de": "Erwachsene 5 €. Freitags von 18 bis 21 Uhr frei."
+      },
+      "transport": {
+        "en": "Take tram T1 to Stäreplaz / Étoile. The entrance is at 18 Avenue Émile Reuter.",
+        "fr": "Prenez le tram T1 jusqu’à Stäreplaz / Étoile. L’entrée se trouve au 18, avenue Émile Reuter.",
+        "de": "Nehmen Sie die Tram T1 bis Stäreplaz / Étoile. Der Eingang liegt an der Avenue Émile Reuter 18."
+      }
+    }
+  },
+  {
+    "slug": "adolphe-bridge",
+    "names": {
+      "en": "Adolphe Bridge",
+      "fr": "Pont Adolphe",
+      "de": "Adolphe-Brücke"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "Boulevard Franklin Delano Roosevelt",
+    "source": "https://www.luxembourg-city.com/en/place/monument/adolphe-bridge",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/f6269820-fda4-11ef-a2e5-d5d52d488692.jpg",
+    "description": {
+      "en": "Cross the Pétrusse on the stone bridge, then find the lower pedestrian and cycle deck for a closer view of the arches. From the upper deck you can compare the green valley with the buildings on Plateau Bourbon.",
+      "fr": "Traversez la Pétrusse sur le pont de pierre, puis rejoignez la passerelle suspendue pour voir les arches de plus près. Depuis le tablier supérieur, comparez la vallée boisée aux bâtiments du plateau Bourbon.",
+      "de": "Überqueren Sie die Pétrusse auf der Steinbrücke und gehen Sie danach zur tieferen Fuß- und Radverbindung, um die Bögen aus der Nähe zu sehen. Oben fällt der Kontrast zwischen dem grünen Tal und den Bauten am Plateau Bourbon auf."
+    }
+  },
+  {
+    "slug": "casino-luxembourg",
+    "names": {
+      "en": "Casino Luxembourg",
+      "fr": "Casino Luxembourg",
+      "de": "Casino Luxembourg"
+    },
+    "kind": "museum",
+    "area": "upper",
+    "address": "41, rue Notre-Dame",
+    "source": "https://www.luxembourg-city.com/en/place/museum/casino-luxembourg-forum-d-art-contemporain",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/c3cb50e0-29bc-11eb-8a21-5d6e9532bd15.jpg",
+    "operator": "Casino Luxembourg – Forum d’art contemporain",
+    "website": "https://casino-luxembourg.lu/en/practical-info/contact-access",
+    "description": {
+      "en": "Start at Rue Notre-Dame and ask which exhibitions occupy each floor. Leave time for the building itself, especially where contemporary installations meet the historic interiors.",
+      "fr": "Commencez rue Notre-Dame et renseignez-vous sur les expositions de chaque étage. Prenez le temps d’observer le bâtiment, surtout lorsque les installations contemporaines dialoguent avec les intérieurs historiques.",
+      "de": "Beginnen Sie an der Rue Notre-Dame und fragen Sie nach den Ausstellungen auf den einzelnen Etagen. Achten Sie auf das Zusammenspiel zeitgenössischer Installationen und historischer Innenräume."
+    },
+    "details": {
+      "hours": {
+        "en": "11:00–19:00, Thursday until 21:00, closed Tuesday.",
+        "fr": "11 h–19 h, jeudi jusqu’à 21 h, fermé le mardi.",
+        "de": "11–19 Uhr, donnerstags bis 21 Uhr, dienstags geschlossen."
+      },
+      "ticket": {
+        "en": "Free admission.",
+        "fr": "Entrée gratuite.",
+        "de": "Eintritt frei."
+      },
+      "transport": {
+        "en": "Take tram T1 to Hamilius. The lift entrance is at 7 Boulevard Roosevelt.",
+        "fr": "Prenez le tram T1 jusqu’à Hamilius. L’entrée avec ascenseur est au 7, boulevard Roosevelt.",
+        "de": "Nehmen Sie die Tram T1 bis Hamilius. Der Eingang mit Aufzug liegt am Boulevard Roosevelt 7."
+      }
+    }
+  },
+  {
+    "slug": "notre-dame-cathedral",
+    "names": {
+      "en": "Notre-Dame Cathedral",
+      "fr": "Cathédrale Notre-Dame",
+      "de": "Kathedrale Notre-Dame"
+    },
+    "kind": "church",
+    "area": "upper",
+    "address": "Boulevard Roosevelt / rue Notre-Dame",
+    "source": "https://www.luxembourg-city.com/en/place/church/cathedral-of-the-blessed-virgin",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/c41d1980-29bc-11eb-bb0c-3db388433930.jpg",
+    "operator": "Archidiocèse de Luxembourg",
+    "website": "https://www.cathol.lu/",
+    "description": {
+      "en": "Approach along Rue Notre-Dame for a view of the towers, then take time inside for the stained glass and the change in scale from the street to the nave. Leave the central aisle clear during services.",
+      "fr": "Approchez par la rue Notre-Dame pour voir les tours, puis prenez le temps d’observer les vitraux et le changement d’échelle entre la rue et la nef. Laissez l’allée centrale libre pendant les offices.",
+      "de": "Von der Rue Notre-Dame sehen Sie die Türme gut. Nehmen Sie sich drinnen Zeit für die Glasfenster und den Übergang von der engen Straße zum hohen Kirchenschiff. Halten Sie den Mittelgang während der Gottesdienste frei."
+    }
+  },
+  {
+    "slug": "central-railway-station",
+    "names": {
+      "en": "Luxembourg Central Station",
+      "fr": "Gare centrale de Luxembourg",
+      "de": "Bahnhof Luxemburg"
+    },
+    "kind": "outdoor",
+    "area": "gare",
+    "address": "Place de la Gare",
+    "source": "https://www.luxembourg-city.com/en/place/monument/central-railway-station",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/a5bf4fa0-5cfa-11ec-940b-97e83b45cd5c.jpg",
+    "operator": "CFL",
+    "website": "https://www.cfl.lu/",
+    "description": {
+      "en": "Begin on Place de la Gare to see the station façade and clock tower. Step to the side of the entrance for a photograph and leave the main flow of passengers clear.",
+      "fr": "Commencez place de la Gare pour découvrir la façade et la tour de l’horloge. Placez-vous sur le côté de l’entrée pour photographier le bâtiment sans gêner les voyageurs.",
+      "de": "Beginnen Sie auf der Place de la Gare mit der Fassade und dem Uhrturm. Stellen Sie sich für ein Foto seitlich vom Eingang auf, damit der Durchgang für Reisende frei bleibt."
+    }
+  },
+  {
+    "slug": "cercle-cite-city-palace",
+    "names": {
+      "en": "Cercle Cité",
+      "fr": "Cercle Cité",
+      "de": "Cercle Cité"
+    },
+    "kind": "museum",
+    "area": "upper",
+    "address": "Place d'Armes",
+    "source": "https://www.luxembourg-city.com/en/place/monument/cercle-cite-city-palace",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/c33bf260-29bc-11eb-a02c-bf74bfe0826d.jpg",
+    "operator": "Cercle Cité",
+    "website": "https://cerclecite.lu/",
+    "description": {
+      "en": "View the ornate façade from Place d’Armes, then look up the exhibition programme. The Ratskeller exhibition entrance is separate from the ceremonial frontage on the square.",
+      "fr": "Observez la façade ouvragée depuis la place d’Armes, puis consultez le programme des expositions. L’espace Ratskeller dispose d’une entrée distincte de la façade d’apparat sur la place.",
+      "de": "Betrachten Sie die verzierte Fassade von der Place d’Armes aus und prüfen Sie anschließend das Ausstellungsprogramm. Der Ratskeller hat einen eigenen Eingang abseits der repräsentativen Platzfassade."
+    }
+  },
+  {
+    "slug": "champ-du-glacis",
+    "names": {
+      "en": "Champ du Glacis",
+      "fr": "Champ du Glacis",
+      "de": "Glacisfeld"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "21 Allée Scheffer L-2520 Luxembourg",
+    "source": "https://www.luxembourg-city.com/en/place/monument/champ-du-glacis",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/c06d2930-c33b-11ed-98e6-e1445f9d97ff.jpg",
+    "operator": "Ville de Luxembourg",
+    "description": {
+      "en": "Start from the tram side on Allée Scheffer and look across the fairground before crossing. The experience changes completely during the Schueberfouer, when the open space fills with rides and food stalls.",
+      "fr": "Arrivez du côté du tram, allée Scheffer, et observez le champ de foire avant de le traverser. Pendant la Schueberfouer, les manèges et les stands transforment entièrement le lieu.",
+      "de": "Kommen Sie von der Tram an der Allée Scheffer und schauen Sie über den Festplatz, bevor Sie ihn queren. Während der Schueberfouer verändern Fahrgeschäfte und Essensstände den Platz grundlegend."
+    }
+  },
+  {
+    "slug": "chemin-de-la-corniche",
+    "names": {
+      "en": "Chemin de la Corniche",
+      "fr": "Chemin de la Corniche",
+      "de": "Chemin de la Corniche"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "Chemin de la Corniche",
+    "source": "https://www.luxembourg-city.com/en/place/fortification/chemin-de-la-corniche",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/c25e9280-29bc-11eb-83b1-a593aa267da8.jpg",
+    "description": {
+      "en": "Follow the rampart path above the Alzette, stopping where the roofs of Grund and Neimënster line up below. Finish at the Bock end or reverse the walk to return to the upper-town streets.",
+      "fr": "Suivez le chemin des remparts au-dessus de l’Alzette, en vous arrêtant là où les toits du Grund et de Neimënster s’alignent en contrebas. Terminez côté Bock ou revenez par le même chemin vers la Ville-Haute.",
+      "de": "Folgen Sie dem Wallweg über der Alzette und halten Sie dort an, wo sich die Dächer des Grund und Neimënster unter Ihnen staffeln. Gehen Sie bis zum Bock oder kehren Sie auf demselben Weg zur Oberstadt zurück."
+    }
+  },
+  {
+    "slug": "europa-experience-luxembourg",
+    "names": {
+      "en": "Europa Experience",
+      "fr": "Europa Experience",
+      "de": "Europa Experience"
+    },
+    "kind": "museum",
+    "area": "kirchberg",
+    "address": "17, avenue John F. Kennedy, bâtiment Adenauer",
+    "source": "https://www.luxembourg-city.com/en/place/museum/europa-experience-luxembourg",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/cf24aa80-1378-11ef-b153-498e9c08473f.jpg",
+    "operator": "Parlement européen",
+    "website": "https://visiting.europarl.europa.eu/",
+    "description": {
+      "en": "Use the entrance of the Adenauer building on Avenue John F. Kennedy. Start with the overview of the EU institutions, then use the interactive exhibits to follow how a decision moves through them.",
+      "fr": "Prenez l’entrée du bâtiment Adenauer sur l’avenue John F. Kennedy. Commencez par la présentation des institutions européennes, puis suivez le parcours d’une décision grâce aux dispositifs interactifs.",
+      "de": "Nehmen Sie den Eingang des Adenauer-Gebäudes an der Avenue John F. Kennedy. Beginnen Sie mit dem Überblick über die EU-Institutionen und verfolgen Sie danach an den interaktiven Stationen den Weg einer Entscheidung."
+    }
+  },
+  {
+    "slug": "court-of-justice",
+    "names": {
+      "en": "Court of Justice of the European Union",
+      "fr": "Cour de justice de l’Union européenne",
+      "de": "Gerichtshof der Europäischen Union"
+    },
+    "kind": "outdoor",
+    "area": "kirchberg",
+    "address": "45, boulevard Konrad Adenauer",
+    "source": "https://www.luxembourg-city.com/en/place/monument/european-court-of-justice-luxembourg",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/a713d180-c342-11ed-8f26-11275f22bcb3.jpg",
+    "operator": "Cour de justice de l’Union européenne",
+    "website": "https://curia.europa.eu/",
+    "description": {
+      "en": "See the bronze-toned towers from Boulevard Konrad Adenauer. For an interior visit or hearing, consult the Court’s visitor programme before travelling and follow its access instructions.",
+      "fr": "Observez les tours aux reflets de bronze depuis le boulevard Konrad Adenauer. Pour entrer ou assister à une audience, consultez le programme de la Cour avant le départ et suivez ses consignes d’accès.",
+      "de": "Betrachten Sie die bronzefarbenen Türme vom Boulevard Konrad Adenauer aus. Für einen Besuch im Gebäude oder eine Verhandlung prüfen Sie vorab das Besucherprogramm und seine Zugangshinweise."
+    }
+  },
+  {
+    "slug": "fish-market",
+    "names": {
+      "en": "Fish Market Square",
+      "fr": "Marché-aux-Poissons",
+      "de": "Fischmarkt"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "rue Sigefroi",
+    "source": "https://www.luxembourg-city.com/en/place/monument/fish-market",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/bc95d2d0-29bc-11eb-9b6f-2d8c91cce2fc.jpg",
+    "description": {
+      "en": "Walk into the square from Rue Sigefroi and pause where the narrow streets open out. Use the museum corner as a reference point before continuing toward Saint-Michel.",
+      "fr": "Entrez sur la place par la rue Sigefroi et faites une pause au débouché des ruelles. Repérez l’angle du musée avant de poursuivre vers Saint-Michel.",
+      "de": "Betreten Sie den Platz von der Rue Sigefroi aus und halten Sie dort an, wo sich die engen Gassen öffnen. Orientieren Sie sich an der Museumsecke und gehen Sie danach in Richtung Sankt Michael."
+    }
+  },
+  {
+    "slug": "grand-ducal-palace",
+    "names": {
+      "en": "Grand Ducal Palace",
+      "fr": "Palais grand-ducal",
+      "de": "Großherzoglicher Palast"
+    },
+    "kind": "tour",
+    "area": "upper",
+    "address": "17, rue du Marché-aux-Herbes",
+    "source": "https://www.luxembourg-city.com/en/place/iconic-buildings/grand-ducal-palace",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/6c86f600-5fbe-11eb-b6ed-7b9fa3549b57.jpg",
+    "operator": "Maison du Grand-Duc",
+    "website": "https://monarchie.lu/",
+    "description": {
+      "en": "From Rue du Marché-aux-Herbes, look up at the stonework across the front of the palace. Plan an exterior stop by default and book separately if guided interior visits are on sale.",
+      "fr": "Depuis la rue du Marché-aux-Herbes, levez les yeux vers le travail de la pierre sur la façade. Prévoyez d’abord un arrêt extérieur et réservez séparément si les visites intérieures sont en vente.",
+      "de": "Schauen Sie von der Rue du Marché-aux-Herbes auf die Steinverzierungen der Fassade. Planen Sie zunächst eine Außenbesichtigung und buchen Sie separat, wenn Innenführungen angeboten werden."
+    }
+  },
+  {
+    "slug": "grand-duchess-charlotte-bridge",
+    "names": {
+      "en": "Grand Duchess Charlotte Bridge",
+      "fr": "Pont Grande-Duchesse Charlotte",
+      "de": "Großherzogin-Charlotte-Brücke"
+    },
+    "kind": "outdoor",
+    "area": "kirchberg",
+    "address": "Pont Grande-Duchesse Charlotte",
+    "source": "https://www.luxembourg-city.com/en/place/monument/grand-duchess-charlotte-bridge",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/bb23c040-29bc-11eb-addb-db3dfcea1d5f.jpg",
+    "description": {
+      "en": "Walk across the red bridge on the designated pedestrian path for views down toward Pfaffenthal. Keep clear of the cycle and tram space, and continue to the Kirchberg side if you are visiting the Philharmonie.",
+      "fr": "Traversez le pont rouge sur le chemin piéton pour regarder vers le Pfaffenthal. Restez à l’écart des voies cyclables et du tram, puis poursuivez côté Kirchberg si vous allez à la Philharmonie.",
+      "de": "Überqueren Sie die Rote Brücke auf dem Gehweg und schauen Sie hinunter nach Pfaffenthal. Halten Sie die Rad- und Tramwege frei und gehen Sie zur Kirchberg-Seite weiter, wenn Sie die Philharmonie besuchen."
+    }
+  },
+  {
+    "slug": "holy-ghost-citadel",
+    "names": {
+      "en": "Holy Ghost Citadel",
+      "fr": "Citadelle du Saint-Esprit",
+      "de": "Heiliggeist-Zitadelle"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "Plateau du Saint-Esprit",
+    "source": "https://www.luxembourg-city.com/en/place/fortification/holy-ghost-citadel",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/ba51edc0-29bc-11eb-8f2f-f9cf30727a0c.jpg",
+    "description": {
+      "en": "Walk to the edge of the plateau to read the terrain from above. Look across toward the Rham plateau before heading back through the streets of the Cité judiciaire.",
+      "fr": "Gagnez le bord du plateau pour comprendre le relief depuis les hauteurs. Regardez vers le plateau du Rham avant de revenir par les rues de la Cité judiciaire.",
+      "de": "Gehen Sie zum Rand des Plateaus, um das Gelände von oben zu erfassen. Schauen Sie zum Rham-Plateau hinüber und kehren Sie durch die Straßen der Cité judiciaire zurück."
+    }
+  },
+  {
+    "slug": "letzebuerg-city-museum",
+    "names": {
+      "en": "Lëtzebuerg City Museum",
+      "fr": "Lëtzebuerg City Museum",
+      "de": "Lëtzebuerg City Museum"
+    },
+    "kind": "museum",
+    "area": "upper",
+    "address": "14, rue du St-Esprit",
+    "source": "https://www.luxembourg-city.com/en/place/museum/letzebuerg-city-museum",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/b3ac0ff0-29bc-11eb-85f0-0d333ef689ec.jpg",
+    "operator": "Ville de Luxembourg",
+    "website": "https://citymuseum.lu/",
+    "description": {
+      "en": "Start with the city history displays and use the models to understand how the upper town and river valleys fit together. Save the glass lift and its changing view for the trip between floors.",
+      "fr": "Commencez par les salles consacrées à l’histoire de la ville et les maquettes pour situer la Ville-Haute et les vallées. Prenez ensuite l’ascenseur vitré pour observer le paysage changer d’un étage à l’autre.",
+      "de": "Beginnen Sie mit der Stadtgeschichte und den Modellen, um Oberstadt und Flusstäler einzuordnen. Nutzen Sie anschließend den gläsernen Aufzug, dessen Ausblick sich zwischen den Etagen verändert."
+    }
+  },
+  {
+    "slug": "viaduct",
+    "names": {
+      "en": "Passerelle Viaduct",
+      "fr": "Passerelle",
+      "de": "Passerelle-Viadukt"
+    },
+    "kind": "outdoor",
+    "area": "gare",
+    "address": "5 Avenue de la Gare",
+    "source": "https://www.luxembourg-city.com/en/place/monument/viaduct",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/257a50c0-58b5-11f0-8728-11db61074cb7.jpg",
+    "description": {
+      "en": "Cross the old viaduct between the station quarter and the upper town, then look down the Pétrusse valley from the pavement. Its line of arches is easiest to see from a separate valley viewpoint.",
+      "fr": "Traversez l’ancien viaduc entre le quartier de la Gare et la Ville-Haute, puis regardez la vallée de la Pétrusse depuis le trottoir. Depuis la vallée, le recul permet de distinguer sa rangée d’arches.",
+      "de": "Überqueren Sie den alten Viadukt zwischen Bahnhofsviertel und Oberstadt und schauen Sie vom Gehweg ins Pétrusse-Tal. Vom Tal aus erkennen Sie die Reihe seiner Bögen besonders gut."
+    }
+  },
+  {
+    "slug": "mudam",
+    "names": {
+      "en": "Mudam Luxembourg",
+      "fr": "Mudam Luxembourg",
+      "de": "Mudam Luxembourg"
+    },
+    "kind": "museum",
+    "area": "kirchberg",
+    "address": "3, Park Dräi Eechelen",
+    "source": "https://www.luxembourg-city.com/en/place/museum/mudam-museum-of-modern-art-grand-duc-jean-a-luxembourg",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/b2294b20-29bc-11eb-960f-c34d6f3dd0d0.jpg",
+    "operator": "Mudam Luxembourg",
+    "website": "https://www.mudam.com/",
+    "description": {
+      "en": "Approach through Park Dräi Eechelen to see how I. M. Pei’s glass and stone forms rise above the old fortifications. Inside, begin with the central hall before choosing galleries from the current programme.",
+      "fr": "Arrivez par le parc Dräi Eechelen pour observer les formes de pierre et de verre d’I. M. Pei au-dessus des fortifications. À l’intérieur, commencez par le hall central avant de choisir les galeries selon le programme.",
+      "de": "Kommen Sie durch den Park Dräi Eechelen und betrachten Sie I. M. Peis Glas- und Steinformen über den Festungsresten. Beginnen Sie innen in der zentralen Halle und wählen Sie danach die Galerien aus dem aktuellen Programm."
+    }
+  },
+  {
+    "slug": "muerbelsmillen",
+    "names": {
+      "en": "Muerbelsmillen",
+      "fr": "Muerbelsmillen",
+      "de": "Muerbelsmillen"
+    },
+    "kind": "museum",
+    "area": "valley",
+    "address": "69 Rue Mohrfels",
+    "source": "https://www.luxembourg-city.com/en/place/museum/muerbelsmillen",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/387c1f70-d32a-11ef-9463-1d2e09cf939f.jpg",
+    "operator": "Ville de Luxembourg",
+    "description": {
+      "en": "Look for the mill on Rue Mohrfels in Pfaffenthal. Inside, pay attention to the machinery that explains how mustard was made here, then step back outside to place the building in the former milling district.",
+      "fr": "Repérez le moulin rue Mohrfels au Pfaffenthal. Observez les machines qui expliquent la fabrication de la moutarde, puis ressortez pour replacer le bâtiment dans l’ancien quartier des moulins.",
+      "de": "Suchen Sie die Mühle an der Rue Mohrfels in Pfaffenthal. Achten Sie auf die Maschinen zur Senfherstellung und betrachten Sie das Gebäude anschließend im Zusammenhang des ehemaligen Mühlenviertels."
+    }
+  },
+  {
+    "slug": "musee-drai-eechelen",
+    "names": {
+      "en": "Musée Dräi Eechelen",
+      "fr": "Musée Dräi Eechelen",
+      "de": "Musée Dräi Eechelen"
+    },
+    "kind": "museum",
+    "area": "kirchberg",
+    "address": "5, Park Dräi Eechelen",
+    "source": "https://www.luxembourg-city.com/en/place/museum/musee-drai-eechelen-luxembourg",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/b17c9860-29bc-11eb-a224-0147fd82e6a6.jpg",
+    "operator": "MNAHA",
+    "website": "https://m3e.public.lu/",
+    "description": {
+      "en": "Pause outside at the three acorn-topped towers of Fort Thüngen, then use the museum displays to understand how the fortress changed under successive powers. Treat the fort and museum as one stop.",
+      "fr": "Arrêtez-vous devant les trois tours à glands du fort Thüngen, puis observez dans le musée comment la forteresse a évolué sous différents pouvoirs. Réunissez le fort et le musée en une seule visite.",
+      "de": "Halten Sie vor den drei Eicheltürmen des Fort Thüngen an und verfolgen Sie im Museum, wie sich die Festung unter wechselnden Herrschaften entwickelte. Planen Sie Fort und Museum als einen gemeinsamen Besuch."
+    }
+  },
+  {
+    "slug": "national-library",
+    "names": {
+      "en": "National Library of Luxembourg",
+      "fr": "Bibliothèque nationale du Luxembourg",
+      "de": "Luxemburgische Nationalbibliothek"
+    },
+    "kind": "museum",
+    "area": "kirchberg",
+    "address": "37D, Avenue John F. Kennedy",
+    "source": "https://www.luxembourg-city.com/en/place/monument/bibliotheque-nationale-luxembourg",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/b11ef820-29bc-11eb-b092-ef93742cccb0.jpg",
+    "operator": "Bibliothèque nationale du Luxembourg",
+    "website": "https://bnl.public.lu/",
+    "description": {
+      "en": "Enter from Avenue John F. Kennedy and use the public visitor information to find exhibitions or reading areas. Keep voices low near the study desks and check registration rules before requesting materials.",
+      "fr": "Entrez par l’avenue John F. Kennedy et consultez les informations d’accueil pour repérer les expositions ou espaces de lecture. Parlez à voix basse près des tables de travail et vérifiez les règles d’inscription avant de demander des documents.",
+      "de": "Betreten Sie die Bibliothek von der Avenue John F. Kennedy und informieren Sie sich über Ausstellungen und Lesebereiche. Sprechen Sie bei den Arbeitsplätzen leise und prüfen Sie die Anmelderegeln, bevor Sie Medien bestellen."
+    }
+  },
+  {
+    "slug": "nationalmusee",
+    "names": {
+      "en": "Nationalmusée um Fëschmaart",
+      "fr": "Nationalmusée um Fëschmaart",
+      "de": "Nationalmusée um Fëschmaart"
+    },
+    "kind": "museum",
+    "area": "upper",
+    "address": "Marché-aux-Poissons",
+    "source": "https://www.luxembourg-city.com/en/place/museum/national-museum-of-history-and-art-luxembourg",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/b0c472a0-29bc-11eb-9904-55d8175ed31c.jpg",
+    "operator": "MNAHA",
+    "website": "https://www.nationalmusee.lu/en/visit/practical-infos/opening-times-and-admission",
+    "description": {
+      "en": "Enter from the Fish Market and choose a floor to begin with. The archaeology displays descend into levels cut into the rock, while the upper galleries give a different perspective on the national collections.",
+      "fr": "Entrez depuis le Marché-aux-Poissons et choisissez un étage pour commencer. Les collections archéologiques descendent dans la roche, tandis que les galeries supérieures offrent une autre perspective sur les collections nationales.",
+      "de": "Betreten Sie das Museum am Fischmarkt und wählen Sie eine Etage als Einstieg. Die Archäologie führt hinunter in den Fels, während die oberen Galerien einen anderen Blick auf die nationalen Sammlungen bieten."
+    },
+    "details": {
+      "hours": {
+        "en": "Tuesday–Sunday 10:00–18:00, Thursday until 20:00.",
+        "fr": "Du mardi au dimanche de 10 h à 18 h, jeudi jusqu’à 20 h.",
+        "de": "Dienstag bis Sonntag 10–18 Uhr, donnerstags bis 20 Uhr."
+      },
+      "ticket": {
+        "en": "Standard adult admission €7. Last hour before closing is free.",
+        "fr": "Plein tarif 7 €. Entrée gratuite pendant la dernière heure.",
+        "de": "Regulärer Eintritt 7 €. Die letzte Stunde vor Schließung ist kostenlos."
+      }
+    }
+  },
+  {
+    "slug": "naturmusee",
+    "names": {
+      "en": "Naturmusée",
+      "fr": "Naturmusée",
+      "de": "Naturmusée"
+    },
+    "kind": "museum",
+    "area": "valley",
+    "address": "24, rue Münster",
+    "source": "https://www.luxembourg-city.com/en/place/museum/national-museum-of-natural-history",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/b09b9a00-29bc-11eb-a729-1bf23f594845.jpg",
+    "operator": "Musée national d’histoire naturelle",
+    "website": "https://www.mnhn.lu/",
+    "description": {
+      "en": "Find the museum on Rue Münster in Grund. Pick one subject from the natural-history displays for a short family visit, then take a riverside break before continuing toward the abbey.",
+      "fr": "Repérez le musée rue Münster dans le Grund. Pour une courte visite en famille, choisissez un thème parmi les collections, puis faites une pause au bord de l’eau avant de rejoindre l’abbaye.",
+      "de": "Das Museum liegt an der Rue Münster im Grund. Wählen Sie für einen kurzen Familienbesuch ein Thema aus der Naturkunde und machen Sie danach eine Pause am Fluss, bevor Sie zur Abtei weitergehen."
+    }
+  },
+  {
+    "slug": "neimenster",
+    "names": {
+      "en": "Neimënster Abbey",
+      "fr": "Abbaye de Neimënster",
+      "de": "Abtei Neimënster"
+    },
+    "kind": "museum",
+    "area": "valley",
+    "address": "28, rue Münster",
+    "source": "https://www.luxembourg-city.com/en/place/museum/neimenster",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/b05b4f30-29bc-11eb-805e-99183336015d.jpg",
+    "operator": "Centre culturel de rencontre Abbaye de Neumünster",
+    "website": "https://www.neimenster.lu/",
+    "description": {
+      "en": "Enter from Rue Münster and begin in the courtyard to see how the former abbey sits below the cliff. Check the cultural programme before combining the courtyard and exhibition spaces.",
+      "fr": "Entrez par la rue Münster et commencez dans la cour pour situer l’ancienne abbaye au pied de la falaise. Consultez le programme culturel avant de combiner la cour et les espaces d’exposition.",
+      "de": "Betreten Sie das Gelände von der Rue Münster und beginnen Sie im Hof, um die ehemalige Abtei unterhalb des Felsens einzuordnen. Prüfen Sie das Kulturprogramm, bevor Sie Hof und Ausstellungsräume verbinden."
+    }
+  },
+  {
+    "slug": "pfaffenthal-elevator",
+    "names": {
+      "en": "Pfaffenthal Panoramic Elevator",
+      "fr": "Ascenseur panoramique du Pfaffenthal",
+      "de": "Panoramaaufzug Pfaffenthal"
+    },
+    "kind": "outdoor",
+    "area": "valley",
+    "address": "2, Rue du Pont",
+    "source": "https://www.luxembourg-city.com/en/place/monument/panoramic-elevator-of-the-pfaffenthal",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/bd083d40-3709-11ec-a7f8-5f2b5440f339.jpg",
+    "operator": "Ville de Luxembourg",
+    "description": {
+      "en": "Use Rue du Pont for the lower entrance or Parc Pescatore for the upper approach. At the top, step onto the lookout and look along the Alzette before getting back in line for the return ride.",
+      "fr": "Accédez à l’entrée basse par la rue du Pont ou à l’entrée haute par le parc Pescatore. En haut, avancez jusqu’au belvédère et suivez l’Alzette du regard avant de reprendre l’ascenseur.",
+      "de": "Nehmen Sie für den unteren Eingang die Rue du Pont und für den oberen den Parc Pescatore. Treten Sie oben auf die Aussichtsplattform und folgen Sie dem Alzette-Tal mit dem Blick, bevor Sie zurückfahren."
+    },
+    "website": "https://www.vdl.lu/en/getting-around/bike-or-foot/elevators",
+    "details": {
+      "hours": {
+        "en": "Daily 05:45–01:00, except for periodic maintenance. See the city’s calendar.",
+        "fr": "Tous les jours de 5 h 45 à 1 h, sauf pendant l’entretien périodique. Consultez le calendrier de la Ville.",
+        "de": "Täglich 5:45–1 Uhr, außer bei Wartungsarbeiten. Beachten Sie den städtischen Kalender."
+      },
+      "ticket": {
+        "en": "Free public lift.",
+        "fr": "Ascenseur public gratuit.",
+        "de": "Kostenloser öffentlicher Aufzug."
+      },
+      "transport": {
+        "en": "Enter at Parc Pescatore in Ville-Haute or Rue du Pont in Pfaffenthal.",
+        "fr": "Accédez par le parc Pescatore en Ville-Haute ou par la rue du Pont au Pfaffenthal.",
+        "de": "Der Zugang liegt am Parc Pescatore in der Oberstadt oder an der Rue du Pont in Pfaffenthal."
+      }
+    }
+  },
+  {
+    "slug": "philharmonie-luxembourg",
+    "names": {
+      "en": "Philharmonie Luxembourg",
+      "fr": "Philharmonie Luxembourg",
+      "de": "Philharmonie Luxembourg"
+    },
+    "kind": "tour",
+    "area": "kirchberg",
+    "address": "1, Place de l'Europe",
+    "source": "https://www.luxembourg-city.com/en/place/monument/philharmonie-luxembourg",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/a47acb40-2b89-11ee-8a0c-55d7ae327a00.jpg",
+    "operator": "Philharmonie Luxembourg",
+    "website": "https://www.philharmonie.lu/",
+    "description": {
+      "en": "Cross Place de l’Europe for the full view of the colonnade, then move closer to see how the columns curve around the oval building. For a concert, go by the start time and entry instructions on your ticket.",
+      "fr": "Traversez la place de l’Europe pour voir l’ensemble de la colonnade, puis approchez pour observer sa courbe autour du bâtiment ovale. Pour un concert, suivez l’heure et les consignes d’entrée indiquées sur votre billet.",
+      "de": "Überqueren Sie die Place de l’Europe für den Gesamtblick auf die Kolonnade. Aus der Nähe sehen Sie, wie sie sich um den ovalen Bau legt. Für ein Konzert gelten Uhrzeit und Einlasshinweise auf Ihrer Karte."
+    }
+  },
+  {
+    "slug": "place-darmes",
+    "names": {
+      "en": "Place d’Armes",
+      "fr": "Place d’Armes",
+      "de": "Place d’Armes"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "Place d'Armes",
+    "source": "https://www.luxembourg-city.com/en/place/monument/place-d-armes",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/a8b720b0-29bc-11eb-8d2b-a74199d7004e.jpg",
+    "operator": "Ville de Luxembourg",
+    "description": {
+      "en": "Cross the square along its edge for a wide view of the bandstand and the Cercle Cité façade. For a rest, choose a terrace facing the square so you can watch how the space changes around performances or markets.",
+      "fr": "Longez le bord de la place pour cadrer le kiosque et la façade du Cercle Cité. Pour une pause, choisissez une terrasse donnant sur la place et observez son animation lors des concerts ou des marchés.",
+      "de": "Gehen Sie am Platzrand entlang, um Musikpavillon und Cercle Cité gemeinsam zu sehen. Für eine Pause bietet sich eine Terrasse mit Blick auf den Platz an, besonders bei Konzerten oder Märkten."
+    }
+  },
+  {
+    "slug": "place-de-clairefontaine",
+    "names": {
+      "en": "Place de Clairefontaine",
+      "fr": "Place de Clairefontaine",
+      "de": "Place de Clairefontaine"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "Place de Clairefontaine",
+    "source": "https://www.luxembourg-city.com/en/place/monument/place-clairefontaine",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/a83a05d0-29bc-11eb-a96a-2d45943f3790.jpg",
+    "operator": "Ville de Luxembourg",
+    "description": {
+      "en": "Pause at the statue of Grand Duchess Charlotte and walk a half-circle around it to see the figure against different façades. This small square is a short detour between the cathedral and the palace.",
+      "fr": "Arrêtez-vous devant la statue de la grande-duchesse Charlotte, puis faites un demi-tour autour du socle pour changer l’arrière-plan. Cette petite place fait un détour facile entre la cathédrale et le palais.",
+      "de": "Halten Sie an der Statue der Großherzogin Charlotte und wechseln Sie in einem Halbkreis den Blickwinkel vor den Fassaden. Der kleine Platz lässt sich gut zwischen Kathedrale und Palast einbauen."
+    }
+  },
+  {
+    "slug": "place-de-la-constitution",
+    "names": {
+      "en": "Place de la Constitution",
+      "fr": "Place de la Constitution",
+      "de": "Place de la Constitution"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "Boulevard Roosevelt",
+    "source": "https://www.luxembourg-city.com/en/place/monument/place-de-la-constitution",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/0c3b80a0-2f37-11f1-a9d9-836170e32b93.jpg",
+    "operator": "Ville de Luxembourg",
+    "description": {
+      "en": "Start at the Gëlle Fra memorial and move to the edge for the view toward the Adolphe Bridge. The square and monument are a single stop, with the Pétrusse valley immediately below.",
+      "fr": "Commencez au monument de la Gëlle Fra, puis rejoignez le bord de la place pour voir le pont Adolphe. La place et son monument forment une seule étape, juste au-dessus de la vallée de la Pétrusse.",
+      "de": "Beginnen Sie am Denkmal Gëlle Fra und gehen Sie zum Platzrand mit Blick auf die Adolphe-Brücke. Platz und Denkmal bilden einen gemeinsamen Halt direkt über dem Pétrusse-Tal."
+    }
+  },
+  {
+    "slug": "place-de-paris",
+    "names": {
+      "en": "Place de Paris",
+      "fr": "Place de Paris",
+      "de": "Place de Paris"
+    },
+    "kind": "outdoor",
+    "area": "gare",
+    "address": "Place de Paris",
+    "source": "https://www.luxembourg-city.com/en/place/monument/place-de-paris",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/ba167ea0-0657-11ec-be78-8d6736a719b0.jpg",
+    "operator": "Ville de Luxembourg",
+    "description": {
+      "en": "Step off the tram at Place de Paris and move away from the tracks toward the terraces. The square makes a convenient break between the railway station and the uphill walk toward the old town.",
+      "fr": "Descendez du tram à la place de Paris et éloignez-vous des rails vers les terrasses. Faites-y une pause entre la gare et la montée vers la vieille ville.",
+      "de": "Steigen Sie am Place de Paris aus der Tram und gehen Sie von den Gleisen zu den Terrassen. Der Platz eignet sich für eine Pause zwischen Bahnhof und dem Anstieg zur Altstadt."
+    }
+  },
+  {
+    "slug": "rham-plateau",
+    "names": {
+      "en": "Rham Plateau",
+      "fr": "Plateau du Rham",
+      "de": "Rham-Plateau"
+    },
+    "kind": "outdoor",
+    "area": "valley",
+    "address": "1, Plateau du Rham",
+    "source": "https://www.luxembourg-city.com/en/place/monument/rham-plateau",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/a74a6660-29bc-11eb-affe-75b8e8081f3c.jpg",
+    "description": {
+      "en": "Climb from Grund toward the plateau and pause on the side facing the Corniche. Read the old defensive layout across the valley and return by the same approach if you want to avoid adding a longer loop.",
+      "fr": "Montez depuis le Grund et arrêtez-vous sur le côté qui fait face à la Corniche. Observez les anciennes lignes défensives de l’autre côté de la vallée et revenez par la même montée pour éviter une boucle plus longue.",
+      "de": "Steigen Sie vom Grund zum Plateau hinauf und halten Sie auf der Seite gegenüber der Corniche an. Betrachten Sie die alten Verteidigungslinien jenseits des Tals und kehren Sie für eine kurze Runde auf demselben Weg zurück."
+    }
+  },
+  {
+    "slug": "st-michaels-church",
+    "names": {
+      "en": "St Michael’s Church",
+      "fr": "Église Saint-Michel",
+      "de": "Sankt-Michaels-Kirche"
+    },
+    "kind": "church",
+    "area": "upper",
+    "address": "rue Sigefroi",
+    "source": "https://www.luxembourg-city.com/en/place/church/st-michael-s-church",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/a346d120-29bc-11eb-a715-c9f548ee6e9d.jpg",
+    "operator": "Archidiocèse de Luxembourg",
+    "website": "https://www.cathol.lu/",
+    "description": {
+      "en": "Approach from the Fish Market along Rue Sigefroi, then look at the compact church set between the upper town and the Bock. Where the doors are open, keep the visit quiet and look up at the interior arches.",
+      "fr": "Depuis le Marché-aux-Poissons, suivez la rue Sigefroi pour découvrir cette petite église entre la Ville-Haute et le Bock. Si les portes sont ouvertes, entrez discrètement et levez les yeux vers les arcs intérieurs.",
+      "de": "Folgen Sie vom Fischmarkt der Rue Sigefroi zur kleinen Kirche zwischen Oberstadt und Bock. Wenn die Türen geöffnet sind, treten Sie leise ein und schauen Sie zu den Bögen im Innenraum."
+    }
+  },
+  {
+    "slug": "place-guillaume-ii",
+    "names": {
+      "en": "Place Guillaume II",
+      "fr": "Place Guillaume II",
+      "de": "Wilhelmsplatz"
+    },
+    "kind": "outdoor",
+    "area": "upper",
+    "address": "Place Guillaume II",
+    "source": "https://www.luxembourg-city.com/en/place/monument/william-square",
+    "photo": "https://assets.app.luxembourg-city.com/data/thumbs/9e912c90-29bc-11eb-a101-c940580e45bc.jpg",
+    "operator": "Ville de Luxembourg",
+    "description": {
+      "en": "Start by the equestrian statue and turn toward the town hall to see how the square opens around the civic buildings. Move through the perimeter if market stalls occupy the middle.",
+      "fr": "Commencez à la statue équestre et tournez-vous vers l’hôtel de ville pour voir comment la place s’ouvre autour des bâtiments municipaux. Longez le pourtour si les étals occupent le centre.",
+      "de": "Beginnen Sie am Reiterstandbild und drehen Sie sich zum Rathaus, um den Platz zwischen den städtischen Gebäuden zu erfassen. Gehen Sie am Rand entlang, wenn Marktstände die Mitte belegen."
+    }
+  }
+]

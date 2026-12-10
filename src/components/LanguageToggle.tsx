@@ -3,7 +3,7 @@
 import { useLocale } from 'next-intl';
 import { routing, type Locale, useRouter, usePathname } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
-import { LOCALE_LABEL } from '@/config/site';
+import { LOCALE_LABEL, localPath } from '@/config/site';
 
 const labels: Record<string, string> = LOCALE_LABEL;
 
@@ -29,6 +29,11 @@ export default function LanguageToggle() {
     
     // 如果当前已经在目标语言，不执行任何操作
     if (next === locale) return;
+
+    if (pathname.startsWith('/nearby-attractions/')) {
+      window.location.assign(localPath(next, pathname) + window.location.search + window.location.hash);
+      return;
+    }
 
     router.replace(pathname, { locale: next });
   }

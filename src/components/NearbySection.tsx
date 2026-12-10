@@ -1,4 +1,5 @@
 import { useTranslations, useLocale, useMessages } from 'next-intl';
+import { nearbyPath, nearbyPlaces } from '@/content/nearby';
 import { localPath, type Locale } from '@/config/site';
 
 type Item = { name: string; desc: string };
@@ -37,6 +38,16 @@ export default function NearbySection() {
             </div>
           ))}
         </div>
+
+        <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
+          {nearbyPlaces.slice(0, 4).map((place) => (
+            <li key={place.slug}>
+              <a href={localPath(locale, nearbyPath(place.slug))} className="text-sm font-medium hover:underline" style={{ color: 'var(--accent)' }}>
+                {place.names[locale]}
+              </a>
+            </li>
+          ))}
+        </ul>
 
         <div className="mt-8">
           <a
