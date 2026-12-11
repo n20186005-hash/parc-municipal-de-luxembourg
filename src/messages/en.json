@@ -1,4 +1,12 @@
 {
+  "accessibility": {
+    "language": "Switch language",
+    "theme": "Toggle theme",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "closePhotos": "Close photo viewer",
+    "breadcrumb": "Breadcrumb"
+  },
   "meta": {
     "title": "Parc Municipal de Luxembourg (Kinnekswiss) | Hours, Map & Visitor Guide",
     "description": "Plan a visit to Parc Municipal de Luxembourg: Kinnekswiss meadow, playground, free entry, opening hours, tram & bus access, parking, picnic spots and events."

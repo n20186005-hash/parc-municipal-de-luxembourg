@@ -1,4 +1,12 @@
 {
+  "accessibility": {
+    "language": "Changer de langue",
+    "theme": "Changer de thème",
+    "previousPhoto": "Photo précédente",
+    "nextPhoto": "Photo suivante",
+    "closePhotos": "Fermer la visionneuse",
+    "breadcrumb": "Fil d’Ariane"
+  },
   "meta": {
     "title": "Parc municipal de Luxembourg (Kinnekswiss) : horaires, accès et carte",
     "description": "Tout pour préparer votre visite : pelouse Kinnekswiss, aires de jeux, entrée gratuite, horaires, tram et bus, stationnement, pique-nique et événements."

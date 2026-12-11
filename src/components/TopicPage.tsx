@@ -16,6 +16,7 @@ const HEADER_KEY: Record<TopicSlug, string> = {
 export default function TopicPage({ slug }: { slug: TopicSlug }) {
   const locale = useLocale() as Locale;
   const tHeader = useTranslations('header');
+  const accessibility = useTranslations('accessibility');
   const tMap = useTranslations('mapSection');
   const tGallery = useTranslations('gallery');
   const content: TopicContent = getTopic(slug, locale);
@@ -53,7 +54,7 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
         style={{ background: 'var(--bg-secondary)', borderBottom: '1px solid var(--border-color)' }}
       >
         <div className="max-w-3xl mx-auto">
-          <nav className="text-xs mb-4" aria-label="Breadcrumb">
+          <nav className="text-xs mb-4" aria-label={accessibility('breadcrumb')}>
             <a href={localPath(locale, '/')} className="hover:underline" style={{ color: 'var(--text-muted)' }}>
               {ATTRACTION.name}
             </a>

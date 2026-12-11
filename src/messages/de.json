@@ -1,4 +1,12 @@
 {
+  "accessibility": {
+    "language": "Sprache wechseln",
+    "theme": "Farbschema wechseln",
+    "previousPhoto": "Vorheriges Foto",
+    "nextPhoto": "Nächstes Foto",
+    "closePhotos": "Fotoansicht schließen",
+    "breadcrumb": "Brotkrümelnavigation"
+  },
   "meta": {
     "title": "Stadtpark Luxemburg (Kinnekswiss): Öffnungszeiten, Karte & Tipps",
     "description": "Alles für Ihren Besuch: Kinnekswiss-Wiese, Spielplätze, freier Eintritt, Öffnungszeiten, Tram und Bus, Parken, Picknick und Veranstaltungen."
