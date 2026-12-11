@@ -1,0 +1,702 @@
+{
+  "villa-vauban": {
+    "minutes": "60–90",
+    "faq": {
+      "en": {
+        "q": "Can I combine the garden with a short gallery visit?",
+        "a": "Yes. Start with the villa rooms, pick one temporary exhibition and leave the garden for the end."
+      },
+      "fr": {
+        "q": "Puis-je combiner jardin et visite courte ?",
+        "a": "Oui. Commencez dans la villa, choisissez une exposition temporaire et terminez dans le jardin."
+      },
+      "de": {
+        "q": "Kann ich Garten und einen kurzen Museumsbesuch verbinden?",
+        "a": "Ja. Beginnen Sie in der Villa, wählen Sie eine Sonderausstellung und schließen Sie im Garten ab."
+      }
+    }
+  },
+  "adolphe-bridge": {
+    "minutes": "20–35",
+    "faq": {
+      "en": {
+        "q": "Which deck should I choose for the stone arches?",
+        "a": "Use the lower suspended deck for a close look. Share the path with cyclists and stop clear of the through lane."
+      },
+      "fr": {
+        "q": "Quel tablier choisir pour voir les arcs en pierre ?",
+        "a": "Prenez la passerelle suspendue pour les voir de près. Partagez le passage avec les cyclistes et arrêtez-vous à l’écart."
+      },
+      "de": {
+        "q": "Auf welcher Ebene sehe ich die Steinbögen aus der Nähe?",
+        "a": "Nehmen Sie den unteren Steg. Teilen Sie den Weg mit Radfahrenden und halten Sie am Rand."
+      }
+    }
+  },
+  "casino-luxembourg": {
+    "minutes": "45–75",
+    "faq": {
+      "en": {
+        "q": "Where is the entrance with a lift?",
+        "a": "Use 7 Boulevard Roosevelt. The Rue Notre-Dame entrance is convenient when coming from Hamilius on foot."
+      },
+      "fr": {
+        "q": "Où se trouve l’entrée avec ascenseur ?",
+        "a": "Prenez le 7, boulevard Roosevelt. L’entrée rue Notre-Dame est pratique à pied depuis Hamilius."
+      },
+      "de": {
+        "q": "Wo ist der Eingang mit Aufzug?",
+        "a": "Nutzen Sie Boulevard Roosevelt 7. Von Hamilius aus liegt der Eingang an der Rue Notre-Dame günstig."
+      }
+    }
+  },
+  "notre-dame-cathedral": {
+    "minutes": "25–45",
+    "faq": {
+      "en": {
+        "q": "When is it appropriate to walk through the nave?",
+        "a": "Visit between services, keep conversations quiet and leave the centre aisle free when worshippers are gathering."
+      },
+      "fr": {
+        "q": "Quand peut-on parcourir la nef ?",
+        "a": "Venez entre les offices, parlez à voix basse et laissez l’allée centrale libre lorsque les fidèles se rassemblent."
+      },
+      "de": {
+        "q": "Wann kann ich durch das Kirchenschiff gehen?",
+        "a": "Kommen Sie zwischen den Gottesdiensten, sprechen Sie leise und halten Sie den Mittelgang frei, wenn sich die Gemeinde versammelt."
+      }
+    },
+    "schedule": {
+      "source": "https://www.luxembourg-city.com/en/place/church/cathedral-of-the-blessed-virgin",
+      "hours": {
+        "en": "Mon–Sat 08:00–18:00; Sun 09:00–19:00.",
+        "fr": "Lun.–sam. 8 h–18 h ; dim. 9 h–19 h.",
+        "de": "Mo–Sa 8–18 Uhr; So 9–19 Uhr."
+      },
+      "tickets": {
+        "en": "Free access for a self-guided visit; audio tours are sold separately.",
+        "fr": "Visite libre gratuite ; audioguide payant.",
+        "de": "Individueller Besuch kostenlos; Audiotouren sind kostenpflichtig."
+      }
+    }
+  },
+  "central-railway-station": {
+    "minutes": "15–25",
+    "faq": {
+      "en": {
+        "q": "Can I see the clock tower without entering the platforms?",
+        "a": "Yes. The best overview is from Place de la Gare, outside the passenger entrances."
+      },
+      "fr": {
+        "q": "Puis-je voir la tour sans accéder aux quais ?",
+        "a": "Oui. La place de la Gare offre le meilleur recul, devant les entrées des voyageurs."
+      },
+      "de": {
+        "q": "Sehe ich den Uhrturm ohne Zugang zu den Bahnsteigen?",
+        "a": "Ja. Den besten Überblick haben Sie vom Bahnhofsvorplatz vor den Eingängen."
+      }
+    }
+  },
+  "cercle-cite-city-palace": {
+    "minutes": "25–50",
+    "faq": {
+      "en": {
+        "q": "Do the exhibition and the civic façade share an entrance?",
+        "a": "For the Ratskeller, go to Rue du Curé. Use Place d’Armes for the view of the ceremonial façade."
+      },
+      "fr": {
+        "q": "L’exposition et la façade d’apparat partagent-elles une entrée ?",
+        "a": "Pour le Ratskeller, passez par la rue du Curé. La place d’Armes donne le recul pour la façade d’apparat."
+      },
+      "de": {
+        "q": "Haben Ausstellung und Festfassade denselben Eingang?",
+        "a": "Der Ratskeller liegt an der Rue du Curé. Die repräsentative Fassade sehen Sie von der Place d’Armes."
+      }
+    },
+    "schedule": {
+      "source": "https://cerclecite.lu/en/expositions",
+      "hours": {
+        "en": "Ratskeller exhibitions follow the published schedule, typically 11:00–19:00 while an exhibition is on.",
+        "fr": "Le Ratskeller suit le calendrier des expositions, généralement de 11 h à 19 h pendant une exposition.",
+        "de": "Der Ratskeller folgt dem Ausstellungskalender; während einer Ausstellung meist 11–19 Uhr."
+      },
+      "tickets": {
+        "en": "Check the programme for free exhibitions and any separate workshop registration.",
+        "fr": "Le programme indique les expositions gratuites et les ateliers sur inscription.",
+        "de": "Im Programm stehen kostenlose Ausstellungen und anmeldepflichtige Workshops."
+      }
+    }
+  },
+  "champ-du-glacis": {
+    "minutes": "15–30",
+    "faq": {
+      "en": {
+        "q": "Where should I enter during the Schueberfouer?",
+        "a": "Approach along Allée Scheffer and follow the fair’s signed entrances. Leave the tram corridor clear."
+      },
+      "fr": {
+        "q": "Par où entrer pendant la Schueberfouer ?",
+        "a": "Arrivez par l’allée Scheffer et suivez les accès signalés de la fête. Laissez libre le passage du tram."
+      },
+      "de": {
+        "q": "Wo gehe ich während der Schueberfouer hinein?",
+        "a": "Kommen Sie über die Allée Scheffer und folgen Sie den ausgeschilderten Eingängen. Halten Sie die Tramtrasse frei."
+      }
+    }
+  },
+  "chemin-de-la-corniche": {
+    "minutes": "25–40",
+    "faq": {
+      "en": {
+        "q": "How can I see Grund without using the stairs?",
+        "a": "Follow the upper promenade toward Plateau du Saint-Esprit, then take the public lift to Grund."
+      },
+      "fr": {
+        "q": "Comment rejoindre le Grund sans prendre les escaliers ?",
+        "a": "Suivez la promenade haute vers le plateau du Saint-Esprit, puis prenez l’ascenseur public jusqu’au Grund."
+      },
+      "de": {
+        "q": "Wie erreiche ich Grund ohne Treppen?",
+        "a": "Folgen Sie der oberen Promenade zum Heiliggeist-Plateau und nehmen Sie den öffentlichen Aufzug nach Grund."
+      }
+    }
+  },
+  "europa-experience-luxembourg": {
+    "minutes": "45–75",
+    "faq": {
+      "en": {
+        "q": "Will a photo of my passport get me through security?",
+        "a": "Bring your physical passport or national identity card. Groups of ten or more book ahead."
+      },
+      "fr": {
+        "q": "Une photo de mon passeport suffit-elle au contrôle ?",
+        "a": "Apportez votre passeport ou votre carte d’identité au format physique. Les groupes d’au moins dix personnes réservent."
+      },
+      "de": {
+        "q": "Reicht ein Foto meines Passes bei der Kontrolle?",
+        "a": "Bringen Sie den Reisepass oder Personalausweis im Original mit. Gruppen ab zehn Personen buchen vorab."
+      }
+    },
+    "schedule": {
+      "source": "https://visiting.europarl.europa.eu/en/visitor-offer/other-locations/europa-experience/luxembourg",
+      "hours": {
+        "en": "Mon–Sat 10:00–18:00; last admission 17:30.",
+        "fr": "Lun.–sam. 10 h–18 h ; dernière entrée à 17 h 30.",
+        "de": "Mo–Sa 10–18 Uhr; letzter Einlass 17:30 Uhr."
+      },
+      "tickets": {
+        "en": "Free; individual visitors and groups of up to nine can enter without booking.",
+        "fr": "Gratuit ; accès sans réservation jusqu’à neuf personnes.",
+        "de": "Kostenlos; Einzelbesucher und Gruppen bis neun Personen ohne Buchung."
+      }
+    }
+  },
+  "court-of-justice": {
+    "minutes": "20–35",
+    "faq": {
+      "en": {
+        "q": "Where should an individual visitor go for a hearing?",
+        "a": "Use Rue Charles-Léon Hammes with photo ID at least 15 minutes before the published start. Seating is limited."
+      },
+      "fr": {
+        "q": "Par où un visiteur individuel accède-t-il à une audience ?",
+        "a": "Présentez-vous rue Charles-Léon Hammes avec une pièce d’identité, au moins quinze minutes avant l’heure annoncée. Les places sont limitées."
+      },
+      "de": {
+        "q": "Welchen Eingang nutze ich als Einzelbesucher einer Verhandlung?",
+        "a": "Kommen Sie mit Ausweis mindestens 15 Minuten vor Beginn zur Rue Charles-Léon Hammes. Die Sitzplätze sind begrenzt."
+      }
+    },
+    "schedule": {
+      "source": "https://curia.europa.eu/site/jcms/d2_5481/en/attending-hearings",
+      "hours": {
+        "en": "Public hearings follow the judicial calendar, usually starting at 09:30.",
+        "fr": "Audiences publiques selon le calendrier judiciaire, généralement à 9 h 30.",
+        "de": "Öffentliche Verhandlungen laut Gerichtskalender, in der Regel ab 9:30 Uhr."
+      },
+      "tickets": {
+        "en": "No ticket or advance registration for public hearings; security screening on arrival.",
+        "fr": "Ni billet ni inscription préalable pour les audiences publiques ; contrôle à l’entrée.",
+        "de": "Für öffentliche Verhandlungen sind weder Ticket noch Anmeldung nötig; Einlasskontrolle vor Ort."
+      }
+    }
+  },
+  "fish-market": {
+    "minutes": "10–20",
+    "faq": {
+      "en": {
+        "q": "Is the square a separate stop from the museum?",
+        "a": "Yes. Walk across the square freely. For the galleries, use the separate entrance of the Nationalmusée."
+      },
+      "fr": {
+        "q": "La place se visite-t-elle séparément du musée ?",
+        "a": "Oui. Traversez librement la place. L’entrée du Nationalmusée est distincte."
+      },
+      "de": {
+        "q": "Kann ich den Platz getrennt vom Museum besuchen?",
+        "a": "Ja. Der Platz ist frei zugänglich. Für die Galerien nutzen Sie den separaten Eingang des Nationalmusée."
+      }
+    }
+  },
+  "grand-ducal-palace": {
+    "minutes": "15–25",
+    "faq": {
+      "en": {
+        "q": "Where do the seasonal guided tours meet?",
+        "a": "Meet outside the Luxembourg City Tourist Office on Place Guillaume II. The tour lasts 75 minutes and photography inside is prohibited."
+      },
+      "fr": {
+        "q": "Où partent les visites guidées saisonnières ?",
+        "a": "Le départ se fait devant l’office de tourisme, place Guillaume II. La visite dure 75 minutes et les photos sont interdites à l’intérieur."
+      },
+      "de": {
+        "q": "Wo beginnen die saisonalen Führungen?",
+        "a": "Treffpunkt ist vor dem Tourismusbüro am Wilhelmsplatz. Die Führung dauert 75 Minuten; innen sind Fotos untersagt."
+      }
+    },
+    "schedule": {
+      "source": "https://www.luxembourg-city.com/en/what-s-on/event/grand-ducal-palace",
+      "hours": {
+        "en": "View the façade from the street. Interior tours run only during the summer programme.",
+        "fr": "Façade visible depuis la rue ; visites intérieures uniquement pendant le programme estival.",
+        "de": "Fassade von der Straße sichtbar; Innenführungen nur im Sommerprogramm."
+      },
+      "tickets": {
+        "en": "Street view free. Book a timed interior tour through the tourist office.",
+        "fr": "Vue extérieure gratuite. Réservez un créneau auprès de l’office de tourisme.",
+        "de": "Außenansicht kostenlos. Buchen Sie ein Zeitfenster beim Tourismusbüro."
+      }
+    }
+  },
+  "grand-duchess-charlotte-bridge": {
+    "minutes": "15–30",
+    "faq": {
+      "en": {
+        "q": "How do I get a view of the red steel supports from below?",
+        "a": "Take the Pfaffenthal lift to the valley and use the public paths below the bridge."
+      },
+      "fr": {
+        "q": "Comment voir les appuis rouges depuis le bas ?",
+        "a": "Prenez l’ascenseur du Pfaffenthal jusqu’à la vallée et restez sur les chemins publics sous le pont."
+      },
+      "de": {
+        "q": "Wie sehe ich die roten Stahlstützen von unten?",
+        "a": "Fahren Sie mit dem Pfaffenthal-Aufzug ins Tal und nutzen Sie die öffentlichen Wege unterhalb der Brücke."
+      }
+    }
+  },
+  "holy-ghost-citadel": {
+    "minutes": "20–35",
+    "faq": {
+      "en": {
+        "q": "Does the plateau walk include the archaeological crypt?",
+        "a": "The route stays on the public plateau. For the crypt and casemates, use the heritage interpretation and scheduled visitor offers."
+      },
+      "fr": {
+        "q": "La promenade comprend-elle la crypte archéologique ?",
+        "a": "L’itinéraire reste sur le plateau public. Pour la crypte et les casemates, consultez les ressources patrimoniales et les visites programmées."
+      },
+      "de": {
+        "q": "Führt der Rundgang auch in die archäologische Krypta?",
+        "a": "Der Weg bleibt auf dem öffentlichen Plateau. Informationen zu Krypta und Kasematten finden Sie in den Angeboten der Denkmalpflege."
+      }
+    }
+  },
+  "letzebuerg-city-museum": {
+    "minutes": "60–90",
+    "faq": {
+      "en": {
+        "q": "Which gallery should I start with on a short visit?",
+        "a": "Start with The Luxembourg Story to see the city models, then take the glass lift between levels."
+      },
+      "fr": {
+        "q": "Par quelle exposition commencer pour une visite courte ?",
+        "a": "Choisissez The Luxembourg Story pour les maquettes de la ville, puis prenez l’ascenseur vitré entre les étages."
+      },
+      "de": {
+        "q": "Welche Ausstellung eignet sich für einen kurzen Besuch?",
+        "a": "Beginnen Sie mit The Luxembourg Story und ihren Stadtmodellen. Nutzen Sie dann den Glasaufzug zwischen den Ebenen."
+      }
+    },
+    "schedule": {
+      "source": "https://citymuseum.lu/en/the-museum/general-informations/",
+      "hours": {
+        "en": "Tue–Sun 10:00–18:00; Thu until 20:00; closed Mon.",
+        "fr": "Mar.–dim. 10 h–18 h ; jeu. jusqu’à 20 h ; fermé le lun.",
+        "de": "Di–So 10–18 Uhr; Do bis 20 Uhr; Mo geschlossen."
+      },
+      "tickets": {
+        "en": "Adults €5; free on Thursday 18:00–20:00.",
+        "fr": "Adultes 5 € ; gratuit le jeudi de 18 h à 20 h.",
+        "de": "Erwachsene 5 €; donnerstags 18–20 Uhr kostenlos."
+      }
+    }
+  },
+  "viaduct": {
+    "minutes": "15–25",
+    "faq": {
+      "en": {
+        "q": "Where can I see several arches in one view?",
+        "a": "Use a valley-level path with an open view. On the bridge deck, stay on the pedestrian pavement."
+      },
+      "fr": {
+        "q": "D’où puis-je voir plusieurs arches à la fois ?",
+        "a": "Choisissez un chemin dégagé dans la vallée. Sur le pont, restez sur le trottoir."
+      },
+      "de": {
+        "q": "Wo sehe ich mehrere Bögen auf einmal?",
+        "a": "Wählen Sie einen Talweg mit freier Sicht. Auf der Brücke bleiben Sie auf dem Gehweg."
+      }
+    }
+  },
+  "mudam": {
+    "minutes": "75–120",
+    "faq": {
+      "en": {
+        "q": "What should I do with a water bottle before entering?",
+        "a": "Finish your water outside or leave the bottle behind. Mudam’s visitor rules prohibit liquids inside."
+      },
+      "fr": {
+        "q": "Que faire de ma bouteille d’eau avant d’entrer ?",
+        "a": "Buvez dehors ou laissez la bouteille avant d’entrer. Le règlement du Mudam interdit les liquides à l’intérieur."
+      },
+      "de": {
+        "q": "Was mache ich vor dem Eintritt mit meiner Wasserflasche?",
+        "a": "Trinken Sie draußen oder lassen Sie die Flasche zurück. Im Mudam sind Flüssigkeiten nicht gestattet."
+      }
+    },
+    "schedule": {
+      "source": "https://www.mudam.com/signage/practical-information",
+      "hours": {
+        "en": "The Wednesday late opening runs until 21:00. See the museum’s current calendar for other openings.",
+        "fr": "Le mercredi, la nocturne se termine à 21 h. Consultez le calendrier du musée pour les autres horaires.",
+        "de": "Die Mittwochsöffnung dauert bis 21 Uhr. Die übrigen Zeiten stehen im Museumskalender."
+      },
+      "tickets": {
+        "en": "Adults €10; free on Wednesday from 18:00 to 21:00 for regular museum admission.",
+        "fr": "Adultes 10 € ; entrée ordinaire gratuite le mercredi de 18 h à 21 h.",
+        "de": "Erwachsene 10 €; regulärer Eintritt mittwochs 18–21 Uhr kostenlos."
+      }
+    }
+  },
+  "muerbelsmillen": {
+    "minutes": "35–60",
+    "faq": {
+      "en": {
+        "q": "What machinery should I look for on a guided tour?",
+        "a": "Look for the waterwheel, gears and millstones, then trace the stages of mustard production with the guide."
+      },
+      "fr": {
+        "q": "Quelles machines observer pendant la visite guidée ?",
+        "a": "Repérez la roue à eau, les engrenages et les meules, puis suivez les étapes de fabrication de la moutarde avec le guide."
+      },
+      "de": {
+        "q": "Welche Maschinen sollte ich bei einer Führung ansehen?",
+        "a": "Achten Sie auf Wasserrad, Zahnräder und Mühlsteine und verfolgen Sie mit der Führung die Herstellung des Senfs."
+      }
+    },
+    "schedule": {
+      "source": "https://www.luxembourg-city.com/en/what-s-on/event/decouvrez-la-muerbelsmillen-p6qhyr",
+      "hours": {
+        "en": "Guided interior visits on the dates listed in the programme.",
+        "fr": "Visites guidées intérieures aux dates indiquées au programme.",
+        "de": "Innenführungen zu den im Programm genannten Terminen."
+      },
+      "tickets": {
+        "en": "The regular discovery tour is free; workshops have their own rates.",
+        "fr": "La visite découverte régulière est gratuite ; les ateliers ont leurs propres tarifs.",
+        "de": "Die reguläre Entdeckungsführung ist kostenlos; Workshops haben eigene Preise."
+      }
+    }
+  },
+  "musee-drai-eechelen": {
+    "minutes": "60–90",
+    "faq": {
+      "en": {
+        "q": "Is the museum the same visit as the park outside?",
+        "a": "The towers are visible from the park. Enter the museum separately for the exhibits on the fortress and its history."
+      },
+      "fr": {
+        "q": "La visite du musée comprend-elle le parc extérieur ?",
+        "a": "Les tours sont visibles depuis le parc. Entrez séparément au musée pour les collections sur la forteresse et son histoire."
+      },
+      "de": {
+        "q": "Sind Museum und Park derselbe Besuch?",
+        "a": "Die Türme sind vom Park aus sichtbar. Für die Ausstellungen zur Festung nutzen Sie den Museumseingang."
+      }
+    },
+    "schedule": {
+      "source": "https://m3e.public.lu/en/infos-pratiques.html",
+      "hours": {
+        "en": "Tue–Sun 10:00–18:00; Wed until 20:00; closed Mon.",
+        "fr": "Mar.–dim. 10 h–18 h ; mer. jusqu’à 20 h ; fermé le lun.",
+        "de": "Di–So 10–18 Uhr; Mi bis 20 Uhr; Mo geschlossen."
+      },
+      "tickets": {
+        "en": "Standard €7; free for under-26s and on Wednesday 17:30–20:00.",
+        "fr": "Plein tarif 7 € ; gratuit pour les moins de 26 ans et le mercredi de 17 h 30 à 20 h.",
+        "de": "Regulär 7 €; unter 26 Jahren sowie mittwochs 17:30–20 Uhr kostenlos."
+      }
+    }
+  },
+  "national-library": {
+    "minutes": "30–60",
+    "faq": {
+      "en": {
+        "q": "Do I need a library card for the reading room?",
+        "a": "No card is required to use the room. Leave larger bags and coats in the lockers; borrowing and some services require registration."
+      },
+      "fr": {
+        "q": "Faut-il une carte pour accéder à la salle de lecture ?",
+        "a": "La salle est accessible sans carte. Déposez manteaux et grands sacs aux casiers. L’emprunt et certains services exigent une inscription."
+      },
+      "de": {
+        "q": "Brauche ich einen Bibliotheksausweis für den Lesesaal?",
+        "a": "Der Lesesaal ist ohne Ausweis zugänglich. Legen Sie Mäntel und große Taschen ins Schließfach. Ausleihe und manche Dienste erfordern eine Anmeldung."
+      }
+    },
+    "schedule": {
+      "source": "https://bnl.public.lu/en.html",
+      "hours": {
+        "en": "Reading room Mon–Fri 10:00–20:00; Sat 10:00–18:00.",
+        "fr": "Salle de lecture lun.–ven. 10 h–20 h ; sam. 10 h–18 h.",
+        "de": "Lesesaal Mo–Fr 10–20 Uhr; Sa 10–18 Uhr."
+      },
+      "tickets": {
+        "en": "Free access to the reading room; no reader card required.",
+        "fr": "Salle de lecture gratuite, sans carte de lecteur.",
+        "de": "Lesesaal kostenlos und ohne Bibliotheksausweis zugänglich."
+      }
+    }
+  },
+  "nationalmusee": {
+    "minutes": "75–120",
+    "faq": {
+      "en": {
+        "q": "Where are the archaeological galleries?",
+        "a": "Head to the levels cut below the square. Leave time to return upstairs for the art collections."
+      },
+      "fr": {
+        "q": "Où se trouvent les salles d’archéologie ?",
+        "a": "Descendez dans les niveaux creusés sous la place. Gardez du temps pour remonter vers les collections d’art."
+      },
+      "de": {
+        "q": "Wo finde ich die archäologischen Galerien?",
+        "a": "Gehen Sie in die unter dem Platz aus dem Fels geschnittenen Ebenen. Planen Sie Zeit für die Kunstsammlungen oben ein."
+      }
+    }
+  },
+  "naturmusee": {
+    "minutes": "60–90",
+    "faq": {
+      "en": {
+        "q": "How do I avoid the steep descent with children?",
+        "a": "Take the Grund lift from the Saint-Esprit plateau and approach along Rue Münster at valley level."
+      },
+      "fr": {
+        "q": "Comment éviter la forte descente avec des enfants ?",
+        "a": "Prenez l’ascenseur du Grund depuis le plateau du Saint-Esprit, puis suivez la rue Münster au fond de la vallée."
+      },
+      "de": {
+        "q": "Wie vermeide ich mit Kindern den steilen Abstieg?",
+        "a": "Nehmen Sie den Grund-Aufzug vom Heiliggeist-Plateau und folgen Sie unten der Rue Münster."
+      }
+    },
+    "schedule": {
+      "source": "https://mnhn.public.lu/en/planifiez-votre-visite/horaire-tarifs-acces.html",
+      "hours": {
+        "en": "Tue 10:00–20:00; Wed–Sun 10:00–18:00; closed Mon.",
+        "fr": "Mar. 10 h–20 h ; mer.–dim. 10 h–18 h ; fermé le lun.",
+        "de": "Di 10–20 Uhr; Mi–So 10–18 Uhr; Mo geschlossen."
+      },
+      "tickets": {
+        "en": "Adults €7; free on Tuesdays from 17:30.",
+        "fr": "Adultes 7 € ; gratuit le mardi à partir de 17 h 30.",
+        "de": "Erwachsene 7 €; dienstags ab 17:30 Uhr kostenlos."
+      }
+    }
+  },
+  "neimenster": {
+    "minutes": "30–60",
+    "faq": {
+      "en": {
+        "q": "Can I visit the abbey without booking a performance?",
+        "a": "Yes. The public abbey spaces and exhibitions are free. Use the programme for performances and guided tours."
+      },
+      "fr": {
+        "q": "Puis-je visiter l’abbaye sans réserver un spectacle ?",
+        "a": "Oui. Les espaces publics et les expositions sont gratuits. Consultez le programme pour les spectacles et visites guidées."
+      },
+      "de": {
+        "q": "Kann ich die Abtei ohne Veranstaltungskarte besuchen?",
+        "a": "Ja. Öffentliche Bereiche und Ausstellungen sind kostenlos. Veranstaltungen und Führungen finden Sie im Programm."
+      }
+    },
+    "schedule": {
+      "source": "https://www.neimenster.lu/en/faq-2/",
+      "hours": {
+        "en": "Public areas and exhibitions daily 10:00–18:00.",
+        "fr": "Espaces publics et expositions tous les jours de 10 h à 18 h.",
+        "de": "Öffentliche Bereiche und Ausstellungen täglich 10–18 Uhr."
+      },
+      "tickets": {
+        "en": "Free admission to public areas and exhibitions; event tickets follow the programme.",
+        "fr": "Entrée libre dans les espaces publics et les expositions ; billets de spectacle selon le programme.",
+        "de": "Öffentliche Bereiche und Ausstellungen kostenlos; Veranstaltungskarten laut Programm."
+      }
+    }
+  },
+  "pfaffenthal-elevator": {
+    "minutes": "15–25",
+    "faq": {
+      "en": {
+        "q": "Can I make the ride part of a short old-town walk?",
+        "a": "Start on the upper deck at Parc Pescatore, ride down and use Rue du Pont for the valley side. Return on the lift to avoid the climb."
+      },
+      "fr": {
+        "q": "Puis-je intégrer l’ascenseur à une promenade courte ?",
+        "a": "Partez du parc Pescatore, descendez et sortez rue du Pont. Reprenez l’ascenseur pour éviter la remontée à pied."
+      },
+      "de": {
+        "q": "Lässt sich der Aufzug in einen kurzen Altstadtspaziergang einbauen?",
+        "a": "Beginnen Sie am Parc Pescatore, fahren Sie hinunter und gehen Sie an der Rue du Pont hinaus. Nutzen Sie für den Rückweg erneut den Aufzug."
+      }
+    }
+  },
+  "philharmonie-luxembourg": {
+    "minutes": "15–30",
+    "faq": {
+      "en": {
+        "q": "Can I see the colonnade without a concert ticket?",
+        "a": "Yes. Walk across Place de l’Europe to see the exterior. Follow the event programme for entry to the concert spaces."
+      },
+      "fr": {
+        "q": "Puis-je voir la colonnade sans billet de concert ?",
+        "a": "Oui. Traversez la place de l’Europe pour voir l’extérieur. Le programme indique les conditions d’accès aux salles."
+      },
+      "de": {
+        "q": "Kann ich die Kolonnade ohne Konzertkarte sehen?",
+        "a": "Ja. Überqueren Sie die Place de l’Europe für die Außenansicht. Der Veranstaltungskalender regelt den Zugang zu den Sälen."
+      }
+    }
+  },
+  "place-darmes": {
+    "minutes": "15–30",
+    "faq": {
+      "en": {
+        "q": "Where can I pause without blocking the busy centre?",
+        "a": "Use the perimeter beside the terraces. It gives a clear view of the bandstand and the civic façade."
+      },
+      "fr": {
+        "q": "Où s’arrêter sans gêner le passage au centre ?",
+        "a": "Longez les terrasses en bordure de la place. Vous verrez le kiosque et la façade municipale."
+      },
+      "de": {
+        "q": "Wo kann ich halten, ohne den Durchgang über den Platz zu blockieren?",
+        "a": "Bleiben Sie am Rand bei den Terrassen. Von dort sehen Sie Pavillon und Rathausfassade."
+      }
+    }
+  },
+  "place-de-clairefontaine": {
+    "minutes": "10–20",
+    "faq": {
+      "en": {
+        "q": "Is the statue visible from the surrounding streets?",
+        "a": "Yes. Enter the square from Rue Notre-Dame and walk around the base for a view against different façades."
+      },
+      "fr": {
+        "q": "La statue est-elle visible depuis les rues voisines ?",
+        "a": "Oui. Entrez depuis la rue Notre-Dame et contournez le socle pour varier les façades en arrière-plan."
+      },
+      "de": {
+        "q": "Sehe ich die Statue von den umliegenden Straßen?",
+        "a": "Ja. Kommen Sie von der Rue Notre-Dame und umrunden Sie den Sockel für unterschiedliche Fassaden im Hintergrund."
+      }
+    }
+  },
+  "place-de-la-constitution": {
+    "minutes": "15–30",
+    "faq": {
+      "en": {
+        "q": "Can I see the Pétrusse without descending into the valley?",
+        "a": "Yes. Stay on the terrace above the valley and follow its edge for a view of the bridge."
+      },
+      "fr": {
+        "q": "Puis-je voir la Pétrusse sans descendre dans la vallée ?",
+        "a": "Oui. Restez sur la terrasse et longez le bord pour voir le pont."
+      },
+      "de": {
+        "q": "Sehe ich die Pétrusse ohne Abstieg ins Tal?",
+        "a": "Ja. Bleiben Sie auf der Terrasse und folgen Sie dem Rand zum Blick auf die Brücke."
+      }
+    }
+  },
+  "place-de-paris": {
+    "minutes": "10–20",
+    "faq": {
+      "en": {
+        "q": "Is this a useful stop between the station and the park?",
+        "a": "Yes. Break the walk at the terraces, then follow Avenue de la Liberté toward the old town or board tram T1."
+      },
+      "fr": {
+        "q": "Cette place fait-elle une bonne pause entre la gare et le parc ?",
+        "a": "Oui. Arrêtez-vous aux terrasses, puis suivez l’avenue de la Liberté vers la vieille ville ou prenez le tram T1."
+      },
+      "de": {
+        "q": "Eignet sich der Platz als Zwischenstopp zwischen Bahnhof und Park?",
+        "a": "Ja. Machen Sie bei den Terrassen Pause und folgen Sie der Avenue de la Liberté Richtung Altstadt oder nehmen Sie die Tram T1."
+      }
+    }
+  },
+  "rham-plateau": {
+    "minutes": "35–60",
+    "faq": {
+      "en": {
+        "q": "Which parts should I avoid on the plateau?",
+        "a": "Stay on the signed public Wenzel path near the fortifications. The Op der Rhum residence entrances are for residents and their visitors."
+      },
+      "fr": {
+        "q": "Quels accès éviter sur le plateau ?",
+        "a": "Restez sur le parcours public Wenzel, près des fortifications. Les entrées de la résidence Op der Rhum sont réservées aux résidents et à leurs visiteurs."
+      },
+      "de": {
+        "q": "Welche Bereiche sollte ich auf dem Plateau meiden?",
+        "a": "Bleiben Sie beim Festungswerk auf dem öffentlichen Wenzel-Weg. Die Eingänge der Residenz Op der Rhum dienen den Bewohnern und ihren Gästen."
+      }
+    }
+  },
+  "st-michaels-church": {
+    "minutes": "15–25",
+    "faq": {
+      "en": {
+        "q": "Can I include the church on a short Corniche walk?",
+        "a": "Yes. Stop at the Rue Sigefroi entrance first, then continue directly toward the start of the promenade."
+      },
+      "fr": {
+        "q": "Puis-je inclure l’église dans une courte promenade sur la Corniche ?",
+        "a": "Oui. Arrêtez-vous d’abord à l’entrée rue Sigefroi, puis gagnez directement le début de la promenade."
+      },
+      "de": {
+        "q": "Lässt sich die Kirche mit einem kurzen Gang über die Corniche verbinden?",
+        "a": "Ja. Halten Sie am Eingang an der Rue Sigefroi und gehen Sie anschließend direkt zum Beginn der Promenade."
+      }
+    }
+  },
+  "place-guillaume-ii": {
+    "minutes": "15–25",
+    "faq": {
+      "en": {
+        "q": "How do I cross the square on market days?",
+        "a": "Walk around the perimeter by the city hall or shops and approach the statue from the clearest side."
+      },
+      "fr": {
+        "q": "Comment traverser la place les jours de marché ?",
+        "a": "Longez le pourtour côté hôtel de ville ou commerces et approchez la statue par le côté dégagé."
+      },
+      "de": {
+        "q": "Wie überquere ich den Platz an Markttagen?",
+        "a": "Gehen Sie am Rand beim Rathaus oder bei den Geschäften entlang und nähern Sie sich der Statue von der freien Seite."
+      }
+    }
+  }
+}
