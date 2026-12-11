@@ -3,7 +3,7 @@
 import { useLocale } from 'next-intl';
 import { routing, type Locale, useRouter, usePathname } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
-import { LOCALE_LABEL, localPath } from '@/config/site';
+import { LOCALE_LABEL } from '@/config/site';
 
 const labels: Record<string, string> = LOCALE_LABEL;
 
@@ -31,7 +31,8 @@ export default function LanguageToggle() {
     if (next === locale) return;
 
     if (pathname.startsWith('/nearby-attractions/')) {
-      window.location.assign(localPath(next, pathname) + window.location.search + window.location.hash);
+      // The locale prefix lets the middleware record the choice before redirecting to English’s canonical URL.
+      window.location.assign(`/${next}${pathname}${window.location.search}${window.location.hash}`);
       return;
     }
 
