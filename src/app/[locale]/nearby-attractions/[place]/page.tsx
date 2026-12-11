@@ -74,6 +74,14 @@ export default async function NearbyPlacePage(props: Props) {
               <a className={link} href={venue}>{copy.hours}</a>
               <a className={link} href={visit.map.link}>{copy.reviews}</a>
             </div>
+            {visit.rating && (
+              <p className="mb-4 text-sm" style={{ color: 'var(--text-secondary)' }}>
+                <a className={link} href={visit.map.link}>
+                  {visit.rating.score}/5 · {visit.rating.count} {copy.reviewCount} · Google Maps
+                </a>
+                {' · '}{copy.ratingChecked} <time dateTime={visit.rating.dateIso}>{visit.rating.date}</time>
+              </p>
+            )}
             <figure>
               <img src={place.photo} alt={name} className="w-full rounded-xl aspect-[16/9] object-cover" />
               <figcaption className="mt-2 text-xs" style={{ color: 'var(--text-muted)' }}>
@@ -87,6 +95,16 @@ export default async function NearbyPlacePage(props: Props) {
           <section>
             <h2 className={heading}>{copy.about}</h2>
             {place.operator && <p><strong>{copy.operator}</strong> · <a href={venue} className={link}>{place.operator}</a></p>}
+            {visit.management && (
+              <div className="mt-2">
+                <h3 className="font-semibold">{copy.responsibilities}</h3>
+                <ul className="mt-1 space-y-1">
+                  {visit.management.map(({ name, role, url }) => (
+                    <li key={url}><a href={url} className={link}>{name}</a> · {role[locale]}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
             <p className="mt-2" style={{ color: 'var(--text-secondary)' }}>{place.description[locale]}</p>
           </section>
           <section>

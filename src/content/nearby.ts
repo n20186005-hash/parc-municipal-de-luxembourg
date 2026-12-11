@@ -1,5 +1,7 @@
 import type { Locale } from '@/config/site';
 import entries from './nearby.json';
+import managementData from './nearby-management.json';
+import ratingData from './nearby-ratings.json';
 
 export const nearbyRoot = '/nearby-attractions';
 export const nearbyPath = (slug: string) => `${nearbyRoot}/${slug}`;
@@ -23,13 +25,18 @@ type Place = {
 
 export const nearbyPlaces = entries as Place[];
 
+type Management = { name: string; role: Localized; url: string };
+type Rating = { score: number; count: number; url: string };
+const managementBySlug: Partial<Record<string, Management[]>> = managementData;
+const ratingsBySlug: Partial<Record<string, Rating>> = ratingData.places;
+
 export const visitCopy = {
   en: {
     directory: 'Individual places to visit', about: 'About this place', operator: 'Operator',
     facts: 'Visitor information', address: 'Address or entrance', access: 'Access',
     hours: 'Opening hours', tickets: 'Tickets', transport: 'Getting there',
     walk: 'Suggested route', stay: 'Where to stay',
-    reviews: 'Visitor reviews', maps: 'Open in Google Maps', source: 'Visitor information and photo source',
+    reviews: 'Visitor reviews', ratingChecked: 'Checked', reviewCount: 'reviews', responsibilities: 'Responsible organisations', maps: 'Open in Google Maps', source: 'Visitor information and photo source',
     faq: 'Frequently asked questions', other: 'More places nearby', city: 'Luxembourg City',
     visit: 'Use the entrance or viewpoint on the map below.', continue: 'Continue to',
     entryQuestion: 'What should I check before setting off?', travelQuestion: 'How do I get there?',
@@ -45,7 +52,7 @@ export const visitCopy = {
     facts: 'Informations pratiques', address: 'Adresse ou entrée', access: 'Accès',
     hours: 'Horaires', tickets: 'Billets', transport: 'Comment venir',
     walk: 'Itinéraire conseillé', stay: 'Où séjourner',
-    reviews: 'Avis des visiteurs', maps: 'Ouvrir dans Google Maps', source: 'Informations et source de la photo',
+    reviews: 'Avis des visiteurs', ratingChecked: 'Vérifié le', reviewCount: 'avis', responsibilities: 'Organismes responsables', maps: 'Ouvrir dans Google Maps', source: 'Informations et source de la photo',
     faq: 'Questions fréquentes', other: 'Autres lieux à proximité', city: 'Ville de Luxembourg',
     visit: 'Suivez le plan ci-dessous jusqu’à l’entrée ou au point de vue.', continue: 'Poursuivez vers',
     entryQuestion: 'Que faut-il vérifier avant de partir ?', travelQuestion: 'Comment s’y rendre ?',
@@ -61,7 +68,7 @@ export const visitCopy = {
     facts: 'Besuchsinformationen', address: 'Adresse oder Eingang', access: 'Zugang',
     hours: 'Öffnungszeiten', tickets: 'Eintritt', transport: 'Anreise',
     walk: 'Empfohlener Rundgang', stay: 'Übernachten',
-    reviews: 'Besucherbewertungen', maps: 'In Google Maps öffnen', source: 'Besucherinformationen und Bildquelle',
+    reviews: 'Besucherbewertungen', ratingChecked: 'Geprüft am', reviewCount: 'Bewertungen', responsibilities: 'Zuständige Stellen', maps: 'In Google Maps öffnen', source: 'Besucherinformationen und Bildquelle',
     faq: 'Häufig gestellte Fragen', other: 'Weitere Ziele in der Nähe', city: 'Stadt Luxemburg',
     visit: 'Folgen Sie der Karte unten zum Eingang oder Aussichtspunkt.', continue: 'Weiter geht es zu',
     entryQuestion: 'Was sollte ich vor der Anreise prüfen?', travelQuestion: 'Wie komme ich dorthin?',
@@ -175,9 +182,19 @@ export function nearbyVisit(place: Place, locale: Locale) {
   const related = nextStop ? [nextStop, ...otherPlaces.slice(0, 2)] : otherPlaces.slice(0, 3);
   const next = related[0].names[locale];
   const address = `${place.address}, ${copy.city}`;
+  const rating = ratingsBySlug[place.slug];
+  const map = googlePlace(`${place.names.fr} ${place.address}, Luxembourg`);
+  if (rating) map.link = rating.url;
+
   return {
-    access, hours, ticket, transport, stay, related, address, next,
-    map: googlePlace(`${place.names.fr} ${place.address}, Luxembourg`),
+    access, hours, ticket, transport, stay, related, address, next, map,
+    management: managementBySlug[place.slug],
+    rating: rating ? {
+      score: new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(rating.score),
+      count: new Intl.NumberFormat(locale).format(rating.count),
+      date: new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(ratingData.checkedOn)),
+      dateIso: ratingData.checkedOn,
+    } : undefined,
     faq: [
       { q: copy.entryQuestion, a: `${hours} ${ticket}` },
       { q: copy.travelQuestion, a: transport },

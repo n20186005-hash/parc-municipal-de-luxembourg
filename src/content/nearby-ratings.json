@@ -1,0 +1,145 @@
+{
+  "checkedOn": "2026-12-11",
+  "places": {
+    "villa-vauban": {
+      "score": 4.6,
+      "count": 956,
+      "url": "https://www.google.com/maps/place/Villa+Vauban/@49.6129974,6.1224832,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954ed569d09479:0x96445070a632a52f!8m2!3d49.6129974!4d6.1224832!16s%2Fm%2F0hgmgh4!5m1!1e1"
+    },
+    "adolphe-bridge": {
+      "score": 4.7,
+      "count": 8183,
+      "url": "https://www.google.com/maps/place/Pont+Adolphe/@49.6083531,6.1270177,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d45ff9e7db:0xfd95d465cf3071ce!8m2!3d49.6083531!4d6.1270177!16zL20vMGZ5czRw!5m1!1e1"
+    },
+    "casino-luxembourg": {
+      "score": 4.2,
+      "count": 444,
+      "url": "https://www.google.com/maps/place/Casino+Luxembourg/@49.6098,6.12714,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d4c1b04b15:0x6638110d692fa5d9!8m2!3d49.6098!4d6.12714!16s%2Fg%2F11byzcb4vk!5m1!1e1"
+    },
+    "notre-dame-cathedral": {
+      "score": 4.6,
+      "count": 7367,
+      "url": "https://www.google.com/maps/place/Cathedral+Notre-Dame+of+Luxembourg/@49.6099441,6.131558,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d4a73987f1:0x8d80f4f640a826c6!8m2!3d49.6099441!4d6.131558!16zL20vMGMyemN3!5m1!1e1"
+    },
+    "central-railway-station": {
+      "score": 4.4,
+      "count": 1544,
+      "url": "https://www.google.com/maps/place/Luxembourg/@49.6000452,6.1340571,779m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548c552251229:0xd012118bf5c78619!8m2!3d49.6000452!4d6.1340571!16s%2Fg%2F11ynrjxzf!5m1!1e1"
+    },
+    "cercle-cite-city-palace": {
+      "score": 4.6,
+      "count": 458,
+      "url": "https://www.google.com/maps/place/Cercle+Cit%C3%A9/@49.6114687,6.1301651,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d505a90683:0x2a5c5c6fab52a348!8m2!3d49.6114687!4d6.1301651!16s%2Fm%2F04zzbk8!5m1!1e1"
+    },
+    "chemin-de-la-corniche": {
+      "score": 4.8,
+      "count": 167,
+      "url": "- https://www.google.com/maps/place/Chemin+de+la+corniche/data=!4m7!3m6!1s0x479549003726cb7f:0xbb4709fbc7ed240e!8m2!3d49.6099042!4d6.1342926!16s%2Fg%2F11mlpwzqmz!19sChIJf8smNwBJlUcRDiTtx_sJR7s"
+    },
+    "europa-experience-luxembourg": {
+      "score": 4.3,
+      "count": 68,
+      "url": "https://www.google.com/maps/place/EUROPA+EXPERIENCE+LUXEMBOURG/@49.6213467,6.1489544,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f2cd8a89371:0x94879b4f281bc870!8m2!3d49.6213467!4d6.1489544!16s%2Fg%2F11bbrhhg9v!5m1!1e1"
+    },
+    "fish-market": {
+      "score": 4.3,
+      "count": 38,
+      "url": "https://www.google.com/maps/place/Fishmarket/@49.6114524,6.1338407,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f2d38ec6429:0x92c1fd767efa341e!8m2!3d49.6114524!4d6.1338407!16s%2Fm%2F02vqn36!5m1!1e1"
+    },
+    "grand-ducal-palace": {
+      "score": 4.6,
+      "count": 5951,
+      "url": "https://www.google.com/maps/place/Palais+Grand-Ducal/@49.6108879,6.1327603,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f2d365c715f:0x2d2da3f61fea0188!8m2!3d49.6108879!4d6.1327603!16zL20vMGQxMHpx!5m1!1e1"
+    },
+    "grand-duchess-charlotte-bridge": {
+      "score": 4.5,
+      "count": 295,
+      "url": "https://www.google.com/maps/place/Pont+Grande-Duchesse+Charlotte/@49.6178371,6.132059,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f2ec47a4b9d:0x5de04083f03c051b!8m2!3d49.6178371!4d6.132059!16s%2Fm%2F02768br!5m1!1e1"
+    },
+    "holy-ghost-citadel": {
+      "score": 4.6,
+      "count": 229,
+      "url": "https://www.google.com/maps/place/Citadelle+du+Saint-Esprit/@49.6072264,6.1357389,779m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d28b84e6b1:0xccade37e0b20c6c2!8m2!3d49.6072264!4d6.1357389!16s%2Fg%2F11fyzbsxq0!5m1!1e1"
+    },
+    "letzebuerg-city-museum": {
+      "score": 4.6,
+      "count": 1693,
+      "url": "https://www.google.com/maps/place/Luxembourg+City+History+Museum/@49.6100605,6.1336546,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d2b7df6c9d:0x84352e4a26ed7202!8m2!3d49.6100605!4d6.1336546!16s%2Fm%2F0g55bjg!5m1!1e1"
+    },
+    "viaduct": {
+      "score": 4.6,
+      "count": 1749,
+      "url": "https://www.google.com/maps/place/La+Passerelle/@49.6056473,6.1337245,779m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d1e0d26cd7:0x18caa83b27a72ad5!8m2!3d49.6056473!4d6.1337245!16s%2Fm%2F026_tbd!5m1!1e1"
+    },
+    "mudam": {
+      "score": 4.2,
+      "count": 3716,
+      "url": "https://www.google.com/maps/place/Mudam+Museum+of+Modern+Art/@49.6171219,6.140341,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f310ee796ad:0xbe0ed05187352cae!8m2!3d49.6171219!4d6.140341!16zL20vMGY2N2Jn!5m1!1e1"
+    },
+    "muerbelsmillen": {
+      "score": 4.7,
+      "count": 32,
+      "url": "https://www.google.com/maps/place/Muerbelsmillen/@49.6127077,6.1347024,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954fcf45e1d935:0x2791d2d8afefd7c9!8m2!3d49.6127077!4d6.1347024!16s%2Fg%2F11h_6bclhr!5m1!1e1"
+    },
+    "musee-drai-eechelen": {
+      "score": 4.5,
+      "count": 915,
+      "url": "https://www.google.com/maps/place/Mus%C3%A9e+Dr%C3%A4i+Eechelen/@49.6163693,6.139253,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f319bfcb101:0x35b236f4cc8c6a36!8m2!3d49.6163693!4d6.139253!16s%2Fm%2F0125yc6b!5m1!1e1"
+    },
+    "national-library": {
+      "score": 4.4,
+      "count": 503,
+      "url": "https://www.google.com/maps/place/National+Library+of+Luxembourg+(BnL)/@49.6295127,6.1657603,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f67f50e97a7:0x8fdf723b565b4e1a!8m2!3d49.6295127!4d6.1657603!16s%2Fm%2F02x8wxm!5m1!1e1"
+    },
+    "nationalmusee": {
+      "score": 4.6,
+      "count": 2454,
+      "url": "https://www.google.com/maps/place/National+Art+%26+History+Museum/@49.6116419,6.1338587,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x4795494f798428ad:0xe3b9606b16e95d1f!8m2!3d49.6116419!4d6.1338587!16s%2Fm%2F027fkzk!5m1!1e1"
+    },
+    "naturmusee": {
+      "score": 4.6,
+      "count": 1997,
+      "url": "https://www.google.com/maps/place/Luxembourg+National+Museum+of+Natural+History/@49.609584,6.1356412,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548cd52101d69:0x6c7278cdcf180a29!8m2!3d49.609584!4d6.1356412!16s%2Fm%2F027977p!5m1!1e1"
+    },
+    "neimenster": {
+      "score": 4.6,
+      "count": 3031,
+      "url": "https://www.google.com/maps/place/Neum%C3%BCnster+Abbey/@49.6105833,6.1367506,389m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548cd683e6dd3:0x7b031d8b0611381!8m2!3d49.6102015!4d6.1361551!16zL20vMDV4X2Rz!5m1!1e1"
+    },
+    "pfaffenthal-elevator": {
+      "score": 4.7,
+      "count": 7383,
+      "url": "https://www.google.com/maps/place/Ascenseur+Panoramique+du+Pfaffenthal/@49.6153672,6.1297009,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f2c035ce9ad:0x673ca00d933ff754!8m2!3d49.6153672!4d6.1297009!16s%2Fg%2F11c0xhbxw5!5m1!1e1"
+    },
+    "philharmonie-luxembourg": {
+      "score": 4.8,
+      "count": 3094,
+      "url": "https://www.google.com/maps/place/Philharmonie+Luxembourg/@49.6185697,6.1424806,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f30c5544bc1:0xfea77b1dc5ade26!8m2!3d49.6185697!4d6.1424806!16s%2Fm%2F0270ns6!5m1!1e1"
+    },
+    "place-darmes": {
+      "score": 4.6,
+      "count": 482,
+      "url": "https://www.google.com/maps/place/Place+d'Armes/@49.6113393,6.1294756,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f0022d71cc3:0xe7df982a5efd89c9!8m2!3d49.6113393!4d6.1294756!16s%2Fm%2F0dgs24z!5m1!1e1"
+    },
+    "place-de-la-constitution": {
+      "score": 4.6,
+      "count": 3162,
+      "url": "https://www.google.com/maps/place/Place+de+la+Constitution/@49.6092967,6.1294541,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d4975633e1:0x7d7658708b6ac754!8m2!3d49.6092967!4d6.1294541!16s%2Fg%2F11cjkh0jvt!5m1!1e1"
+    },
+    "rham-plateau": {
+      "score": 4.6,
+      "count": 161,
+      "url": "https://www.google.com/maps/place/Plateau+du+Rham/@49.6091177,6.1391858,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548ccdf267acb:0x865992daed2c737!8m2!3d49.6091177!4d6.1391858!16s%2Fg%2F122h6dsq!5m1!1e1"
+    },
+    "st-michaels-church": {
+      "score": 4.5,
+      "count": 514,
+      "url": "https://www.google.com/maps/place/%C3%89glise+Saint-Michel/@49.611282,6.1348625,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47954f2d4f95728b:0xb24019f39889cc5a!8m2!3d49.611282!4d6.1348625!16s%2Fm%2F0276rzr!5m1!1e1"
+    },
+    "place-guillaume-ii": {
+      "score": 4.4,
+      "count": 4770,
+      "url": "https://www.google.com/maps/place/Place+Guillaume+II/@49.6106417,6.1309702,778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x479548d3342dbc21:0xe44105a822de9ef6!8m2!3d49.6106417!4d6.1309702!16s%2Fm%2F02rcvwk!5m1!1e1"
+    }
+  }
+}

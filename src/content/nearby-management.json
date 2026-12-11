@@ -1,0 +1,115 @@
+{
+  "adolphe-bridge": [
+    {
+      "name": "Administration des ponts et chaussées",
+      "url": "https://travaux.public.lu/fr/projets/projets-ponts-viaducs/pont-adolphe-rehabilitation.html",
+      "role": {
+        "en": "Authority responsible for the bridge rehabilitation",
+        "fr": "Autorité compétente pour la réhabilitation du pont",
+        "de": "Zuständige Behörde für die Sanierung der Brücke"
+      }
+    }
+  ],
+  "grand-duchess-charlotte-bridge": [
+    {
+      "name": "Administration des ponts et chaussées",
+      "url": "https://travaux.public.lu/fr/projets/projets-ponts-viaducs/roud-breck-rehabilitation.html",
+      "role": {
+        "en": "Authority responsible for the bridge rehabilitation and conversion",
+        "fr": "Autorité compétente pour la réhabilitation et la transformation du pont",
+        "de": "Zuständige Behörde für die Sanierung und den Umbau der Brücke"
+      }
+    }
+  ],
+  "viaduct": [
+    {
+      "name": "Administration des ponts et chaussées",
+      "url": "https://travaux.public.lu/fr/projets/projets-ponts-viaducs/2018/passerelle.html",
+      "role": {
+        "en": "Authority responsible for widening the Passerelle",
+        "fr": "Autorité compétente pour l’élargissement de la Passerelle",
+        "de": "Zuständige Behörde für die Verbreiterung der Passerelle"
+      }
+    }
+  ],
+  "fish-market": [
+    {
+      "name": "Ville de Luxembourg – Service Voirie",
+      "url": "https://www.vdl.lu/fr/la-ville/les-services-a-votre-ecoute/service-voirie",
+      "role": {
+        "en": "Maintenance of municipal streets and squares",
+        "fr": "Entretien de la voirie et des places communales",
+        "de": "Unterhalt der Gemeindestraßen und öffentlichen Plätze"
+      }
+    },
+    {
+      "name": "Ville de Luxembourg",
+      "url": "https://www.vdl.lu/sites/default/files/media/magazine/City_2016_11.pdf#page=67",
+      "role": {
+        "en": "Municipal report on the square and Rue Sigefroi redesign",
+        "fr": "Compte rendu municipal du réaménagement de la place et de la rue Sigefroi",
+        "de": "Städtischer Bericht zur Neugestaltung des Platzes und der Rue Sigefroi"
+      }
+    }
+  ],
+  "chemin-de-la-corniche": [
+    {
+      "name": "Ville de Luxembourg – Service Voirie",
+      "url": "https://www.vdl.lu/fr/la-ville/les-services-a-votre-ecoute/service-voirie",
+      "role": {
+        "en": "Municipal contact for maintenance of public paths and railings",
+        "fr": "Contact municipal pour l’entretien des cheminements et garde-corps publics",
+        "de": "Städtischer Ansprechpartner für öffentliche Wege und Geländer"
+      }
+    },
+    {
+      "name": "Institut national pour le patrimoine architectural (INPA)",
+      "url": "https://gouvernement.lu/dam-assets/publications/rapport-activite/minist-culture/inpa/2025-rapport-activite-inpa/rapport-annuel-mep-2025.pdf#page=6",
+      "role": {
+        "en": "Heritage interpretation, including the commemorative plaque on the promenade",
+        "fr": "Mise en valeur du patrimoine, notamment la plaque commémorative de la promenade",
+        "de": "Vermittlung des Kulturerbes, unter anderem mit der Gedenktafel am Panoramaweg"
+      }
+    }
+  ],
+  "holy-ghost-citadel": [
+    {
+      "name": "Institut national pour le patrimoine architectural (INPA)",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2022/07-juillet/19-tansons-crypte-archeologique.html",
+      "role": {
+        "en": "Project owner for the archaeological crypt inside the citadel",
+        "fr": "Maître d’ouvrage pour la mise en valeur de la crypte archéologique de la citadelle",
+        "de": "Bauherr für die Erschließung der archäologischen Krypta in der Zitadelle"
+      }
+    },
+    {
+      "name": "Ministère de la Culture / CDF–MNAHA",
+      "url": "https://m3e.public.lu/fr/actualites/focus/2024/unesco.html",
+      "role": {
+        "en": "Digital interpretation of the citadel’s casemates",
+        "fr": "Mise en valeur numérique des casemates de la citadelle",
+        "de": "Digitale Vermittlung der Kasematten der Zitadelle"
+      }
+    }
+  ],
+  "rham-plateau": [
+    {
+      "name": "SERVIOR",
+      "url": "https://www.servior.lu/wp-content/uploads/2010/02/BROCH_RHUM_FR_012017_SITE.pdf",
+      "role": {
+        "en": "Operator of the Op der Rhum residence in the former barracks",
+        "fr": "Gestionnaire de la résidence Op der Rhum dans les anciennes casernes",
+        "de": "Betreiber der Seniorenresidenz Op der Rhum in den ehemaligen Kasernen"
+      }
+    },
+    {
+      "name": "Institut national pour le patrimoine architectural (INPA)",
+      "url": "https://gouvernement.lu/dam-assets/publications/rapport-activite/minist-culture/inpa/2025-rapport-activite-inpa/rapport-annuel-mep-2025.pdf#page=6",
+      "role": {
+        "en": "Safety and lighting works on the Wenzel path to the Rham plateau",
+        "fr": "Sécurisation et renouvellement de l’éclairage du chemin Wenzel vers le plateau du Rham",
+        "de": "Sicherungsarbeiten und Erneuerung der Beleuchtung am Wenzel-Weg zum Rham-Plateau"
+      }
+    }
+  ]
+}
