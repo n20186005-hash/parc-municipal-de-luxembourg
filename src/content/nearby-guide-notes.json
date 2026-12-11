@@ -1,0 +1,546 @@
+{
+  "villa-vauban": {
+    "en": {
+      "history": "The 1873 villa stands on former fortress ground. Its modern wing houses part of the city's art collection.",
+      "photo": "From the garden path, frame the villa and the modern wing together.",
+      "route": "Enter from Avenue Émile Reuter, cross the garden and compare the old and new galleries."
+    },
+    "fr": {
+      "history": "La villa de 1873 occupe un ancien terrain fortifié. Son aile moderne accueille une partie des collections municipales.",
+      "photo": "Depuis l’allée du jardin, cadrez ensemble la villa et l’aile moderne.",
+      "route": "Entrez par l’avenue Émile Reuter, traversez le jardin et comparez les salles anciennes et modernes."
+    },
+    "de": {
+      "history": "Die Villa von 1873 steht auf ehemaligem Festungsgelände. Der moderne Flügel beherbergt einen Teil der städtischen Kunstsammlung.",
+      "photo": "Vom Gartenweg lassen sich Villa und Neubau gemeinsam aufnehmen.",
+      "route": "Kommen Sie von der Avenue Émile Reuter, durchqueren Sie den Garten und vergleichen Sie die alten und neuen Galerien."
+    }
+  },
+  "adolphe-bridge": {
+    "en": {
+      "history": "Paul Séjourné designed the stone bridge, which opened in 1903 to connect the upper town and the Bourbon plateau.",
+      "photo": "From Place de la Constitution, look for the paired masonry arches and the suspended footbridge underneath.",
+      "route": "Cross the upper deck first, then follow signs to the lower pedestrian deck and return toward the old town."
+    },
+    "fr": {
+      "history": "L’ingénieur Paul Séjourné a conçu ce pont de pierre inauguré en 1903 pour relier la ville haute au plateau Bourbon.",
+      "photo": "Depuis la place de la Constitution, repérez les deux arcs de maçonnerie et la passerelle suspendue dessous.",
+      "route": "Traversez d’abord le tablier supérieur, puis suivez les indications vers la passerelle et revenez vers la vieille ville."
+    },
+    "de": {
+      "history": "Paul Séjourné entwarf die Steinbrücke, die seit 1903 die Oberstadt mit dem Bourbon-Plateau verbindet.",
+      "photo": "Von der Place de la Constitution sehen Sie die beiden Steinbögen und den darunter aufgehängten Steg.",
+      "route": "Überqueren Sie zunächst die obere Ebene und folgen Sie dann den Schildern zum Fußgängersteg zurück Richtung Altstadt."
+    }
+  },
+  "casino-luxembourg": {
+    "en": {
+      "history": "The former Casino bourgeois became a contemporary art centre. The historic façade gives little away about the changing exhibitions inside.",
+      "photo": "Across Rue Notre-Dame, frame the regular window bays and the central entrance.",
+      "route": "Enter from Rue Notre-Dame or use the lift entrance on Boulevard Roosevelt, then check which galleries are open."
+    },
+    "fr": {
+      "history": "L’ancien Casino bourgeois est devenu un centre d’art contemporain. Sa façade historique contraste avec les expositions temporaires.",
+      "photo": "Depuis le côté opposé de la rue Notre-Dame, cadrez les travées et l’entrée centrale.",
+      "route": "Entrez rue Notre-Dame ou prenez l’ascenseur côté boulevard Roosevelt, puis repérez les salles ouvertes."
+    },
+    "de": {
+      "history": "Das ehemalige Casino bourgeois wurde zum Zentrum für Gegenwartskunst. Hinter der historischen Fassade wechseln die Ausstellungen.",
+      "photo": "Von der gegenüberliegenden Seite der Rue Notre-Dame lassen sich Fensterachsen und Haupteingang aufnehmen.",
+      "route": "Nutzen Sie den Eingang an der Rue Notre-Dame oder den Aufzug am Boulevard Roosevelt und prüfen Sie, welche Säle geöffnet sind."
+    }
+  },
+  "notre-dame-cathedral": {
+    "en": {
+      "history": "Built as a Jesuit church in the seventeenth century, Notre-Dame became the cathedral in 1870. Look for the late Gothic forms and Renaissance stonework.",
+      "photo": "Use the north side on Rue Notre-Dame to frame the portal and towers, keeping the entrance clear.",
+      "route": "Walk along Rue Notre-Dame, pause at the entrance and, outside services, follow the side aisle to view the stained glass."
+    },
+    "fr": {
+      "history": "Construite pour les jésuites au XVIIe siècle, Notre-Dame devient cathédrale en 1870. Observez les formes gothiques tardives et les détails Renaissance.",
+      "photo": "Depuis la rue Notre-Dame, cadrez le portail et les tours en laissant l’entrée libre.",
+      "route": "Longez la rue Notre-Dame, marquez une pause au portail puis, hors offices, suivez le bas-côté vers les vitraux."
+    },
+    "de": {
+      "history": "Notre-Dame entstand im 17. Jahrhundert als Jesuitenkirche und wurde 1870 Kathedrale. Achten Sie auf spätgotische Formen und Renaissance-Steinmetzarbeiten.",
+      "photo": "Von der Rue Notre-Dame lassen sich Portal und Türme aufnehmen. Halten Sie den Eingang frei.",
+      "route": "Folgen Sie der Rue Notre-Dame zum Portal und gehen Sie außerhalb der Gottesdienste durch das Seitenschiff zu den Glasfenstern."
+    }
+  },
+  "central-railway-station": {
+    "en": {
+      "history": "The present station replaced an earlier station in the early twentieth century. Its tall clock tower is the visual anchor of the station quarter.",
+      "photo": "Photograph the clock tower from the public square, with a tram in the foreground if one is stopped.",
+      "route": "Start on Place de la Gare, view the entrance from the square and follow Avenue de la Liberté toward Place de Paris."
+    },
+    "fr": {
+      "history": "L’actuelle gare remplace une première gare au début du XXe siècle. Sa haute tour horloge domine le quartier.",
+      "photo": "Photographiez la tour depuis la place, avec un tram à l’arrêt au premier plan si l’occasion se présente.",
+      "route": "Commencez place de la Gare, observez l’entrée depuis la place puis suivez l’avenue de la Liberté vers la place de Paris."
+    },
+    "de": {
+      "history": "Der heutige Bahnhof ersetzte zu Beginn des 20. Jahrhunderts den ersten Bahnhof. Sein Uhrturm prägt das Viertel.",
+      "photo": "Fotografieren Sie den Turm vom Bahnhofsvorplatz aus, gegebenenfalls mit einer haltenden Tram im Vordergrund.",
+      "route": "Beginnen Sie am Bahnhofsvorplatz, betrachten Sie den Eingang und folgen Sie der Avenue de la Liberté zur Place de Paris."
+    }
+  },
+  "cercle-cite-city-palace": {
+    "en": {
+      "history": "The early twentieth-century civic building was designed for receptions. The ornate façade faces Place d’Armes while the Ratskeller provides an exhibition entrance.",
+      "photo": "Stand across the square and look for the relief above the main entrance.",
+      "route": "Cross Place d’Armes toward the façade, then walk around the corner toward the Ratskeller entrance."
+    },
+    "fr": {
+      "history": "Cet édifice municipal du début du XXe siècle était conçu pour les réceptions. Sa façade ornée donne sur la place d’Armes et le Ratskeller accueille des expositions.",
+      "photo": "Depuis l’autre côté de la place, repérez le relief au-dessus du portail.",
+      "route": "Traversez la place d’Armes vers la façade puis contournez l’angle vers l’entrée du Ratskeller."
+    },
+    "de": {
+      "history": "Der städtische Bau aus dem frühen 20. Jahrhundert diente Empfängen. Seine Schmuckfassade liegt an der Place d’Armes; der Ratskeller dient als Ausstellungsraum.",
+      "photo": "Von der anderen Platzseite sehen Sie das Relief über dem Eingang.",
+      "route": "Überqueren Sie den Platz zur Fassade und gehen Sie um die Ecke zum Ratskeller."
+    }
+  },
+  "champ-du-glacis": {
+    "en": {
+      "history": "The name recalls the open ground outside a fortress. The broad space now hosts the Schueberfouer and other events.",
+      "photo": "From Allée Scheffer, use the edge of the square to show its scale. During the fair, include the temporary skyline of rides.",
+      "route": "Arrive from Allée Scheffer and follow the public edge toward Avenue de la Faïencerie. During events, use the marked entrances."
+    },
+    "fr": {
+      "history": "Le nom rappelle le terrain dégagé devant une forteresse. L’esplanade accueille aujourd’hui la Schueberfouer et d’autres événements.",
+      "photo": "Depuis l’allée Scheffer, cadrez la place depuis son bord. Pendant la foire, incluez les manèges dans la ligne d’horizon.",
+      "route": "Arrivez par l’allée Scheffer et longez le bord public vers l’avenue de la Faïencerie. Pendant les événements, utilisez les entrées signalées."
+    },
+    "de": {
+      "history": "Der Name erinnert an das freie Gelände vor einer Festung. Heute finden auf der Fläche die Schueberfouer und weitere Veranstaltungen statt.",
+      "photo": "Nehmen Sie den Platz vom Rand an der Allée Scheffer auf. Zur Kirmes prägen die Fahrgeschäfte die Silhouette.",
+      "route": "Kommen Sie von der Allée Scheffer und folgen Sie dem öffentlichen Rand zur Avenue de la Faïencerie. Nutzen Sie bei Veranstaltungen die ausgeschilderten Eingänge."
+    }
+  },
+  "chemin-de-la-corniche": {
+    "en": {
+      "history": "The terrace follows part of the former fortress patrol path above the Alzette. The present promenade dates from the nineteenth century.",
+      "photo": "At a widened section, frame the roofs of Grund with Neimënster below and the Rham slope behind.",
+      "route": "Start near Saint-Michel and follow the parapet toward the Saint-Esprit plateau. Use the Grund lift if you want to continue at river level."
+    },
+    "fr": {
+      "history": "La terrasse suit une partie de l’ancien chemin de ronde au-dessus de l’Alzette. La promenade actuelle date du XIXe siècle.",
+      "photo": "À un élargissement, cadrez les toits du Grund avec Neimënster en contrebas et le coteau du Rham en arrière-plan.",
+      "route": "Partez de Saint-Michel et suivez le parapet vers le plateau du Saint-Esprit. Prenez l’ascenseur du Grund pour poursuivre au bord de l’eau."
+    },
+    "de": {
+      "history": "Die Terrasse folgt einem ehemaligen Wallweg über der Alzette. Die heutige Promenade stammt aus dem 19. Jahrhundert.",
+      "photo": "Rahmen Sie von einer breiteren Stelle die Dächer des Grund, Neimënster und den Hang des Rham ein.",
+      "route": "Beginnen Sie bei Sankt Michael und folgen Sie der Brüstung zum Heiliggeist-Plateau. Der Aufzug bringt Sie zum Grund hinunter."
+    }
+  },
+  "europa-experience-luxembourg": {
+    "en": {
+      "history": "The European Parliament’s visitor exhibition occupies part of the Konrad Adenauer building in Kirchberg. Interactive stations explain the institutions and their work.",
+      "photo": "From Avenue John F. Kennedy, frame the entrance sign with the contemporary frontage.",
+      "route": "Use the signed entrance by the Parlement européen tram stop, begin with the institutions display and finish at the interactive stations."
+    },
+    "fr": {
+      "history": "L’exposition du Parlement européen occupe une partie du bâtiment Konrad Adenauer au Kirchberg. Les dispositifs interactifs expliquent le rôle des institutions.",
+      "photo": "Depuis l’avenue John F. Kennedy, cadrez l’enseigne d’entrée et la façade contemporaine.",
+      "route": "Prenez l’entrée signalée près de l’arrêt Parlement européen, commencez par les institutions et terminez aux dispositifs interactifs."
+    },
+    "de": {
+      "history": "Die Besucherausstellung des Europäischen Parlaments befindet sich im Konrad-Adenauer-Gebäude auf dem Kirchberg. Interaktive Stationen erläutern die Arbeit der Institutionen.",
+      "photo": "Fotografieren Sie das Eingangsschild mit der modernen Fassade von der Avenue John F. Kennedy aus.",
+      "route": "Nutzen Sie den ausgeschilderten Eingang an der Haltestelle Parlement européen, beginnen Sie mit den Institutionen und schließen Sie an den interaktiven Stationen ab."
+    }
+  },
+  "court-of-justice": {
+    "en": {
+      "history": "The Court’s Kirchberg complex combines the original Palais with later extensions. Its bronze-toned towers contain offices, including translation services.",
+      "photo": "From the public pavement along Boulevard Konrad Adenauer, frame the paired towers against the lower complex.",
+      "route": "View the exterior from the boulevard, then follow published visitor directions to the entrance only if you have arranged an interior visit."
+    },
+    "fr": {
+      "history": "Le complexe de la Cour au Kirchberg associe le Palais d’origine et des extensions. Les tours aux reflets de bronze abritent notamment des services de traduction.",
+      "photo": "Depuis le trottoir du boulevard Konrad Adenauer, cadrez les deux tours au-dessus des bâtiments bas.",
+      "route": "Observez l’extérieur depuis le boulevard, puis suivez les consignes d’accès à l’entrée si vous avez organisé une visite intérieure."
+    },
+    "de": {
+      "history": "Der Gerichtsstandort auf dem Kirchberg verbindet das ursprüngliche Palais mit späteren Erweiterungen. Die bronzefarbenen Türme beherbergen unter anderem Übersetzungsdienste.",
+      "photo": "Vom Gehweg am Boulevard Konrad Adenauer lassen sich beide Türme über den niedrigeren Gebäuden aufnehmen.",
+      "route": "Besichtigen Sie die Außenanlage vom Boulevard aus. Für einen vereinbarten Innenbesuch folgen Sie den veröffentlichten Zugangshinweisen."
+    }
+  },
+  "fish-market": {
+    "en": {
+      "history": "The Marché-aux-Poissons lies at the heart of the old town. The national museum’s modern front stands beside narrow historical streets.",
+      "photo": "Frame the museum façade from the edge of the square and leave the pedestrian line toward Rue Sigefroi clear.",
+      "route": "Enter from Rue Sigefroi, cross the square to the museum frontage, then turn back toward Saint-Michel."
+    },
+    "fr": {
+      "history": "Le Marché-aux-Poissons se trouve au cœur de la vieille ville. La façade moderne du musée national côtoie des ruelles anciennes.",
+      "photo": "Cadrez le musée depuis le bord de la place sans gêner le passage vers la rue Sigefroi.",
+      "route": "Arrivez par la rue Sigefroi, traversez vers le musée, puis revenez en direction de Saint-Michel."
+    },
+    "de": {
+      "history": "Der Fischmarkt liegt im Herzen der Altstadt. Die moderne Museumsfassade grenzt an historische Gassen.",
+      "photo": "Fotografieren Sie das Museum vom Platzrand aus und lassen Sie den Durchgang zur Rue Sigefroi frei.",
+      "route": "Kommen Sie von der Rue Sigefroi, queren Sie den Platz zum Museum und gehen Sie anschließend Richtung Sankt Michael."
+    }
+  },
+  "grand-ducal-palace": {
+    "en": {
+      "history": "The Renaissance frontage began as the city hall. The building later became the Grand Duke’s official city residence.",
+      "photo": "From the opposite pavement of Rue du Marché-aux-Herbes, look for the patterned stone façade and the two slim turrets.",
+      "route": "Approach from Place Guillaume II, pause across from the palace, then continue to the adjoining Chamber of Deputies façade."
+    },
+    "fr": {
+      "history": "La façade Renaissance appartenait à l’ancien hôtel de ville. Le bâtiment est ensuite devenu la résidence officielle du grand-duc en ville.",
+      "photo": "Depuis le trottoir opposé de la rue du Marché-aux-Herbes, observez les motifs de pierre et les deux tourelles.",
+      "route": "Arrivez de la place Guillaume II, arrêtez-vous face au palais puis longez la façade de la Chambre des députés."
+    },
+    "de": {
+      "history": "Die Renaissancefassade gehörte ursprünglich zum Rathaus. Später wurde der Bau zur offiziellen Stadtresidenz des Großherzogs.",
+      "photo": "Schauen Sie von der gegenüberliegenden Seite der Rue du Marché-aux-Herbes auf die Steinmuster und die beiden Türmchen.",
+      "route": "Gehen Sie vom Wilhelmsplatz zum Palais, halten Sie auf der Gegenseite an und folgen Sie danach der Fassade der Abgeordnetenkammer."
+    }
+  },
+  "grand-duchess-charlotte-bridge": {
+    "en": {
+      "history": "Opened in 1966, the red steel bridge links the upper town and Kirchberg across the Alzette valley. The sloping steel supports are easy to identify from below.",
+      "photo": "Use the Pfaffenthal side at valley level for the red supports against the hillside.",
+      "route": "Cross on the designated pedestrian pavement. For a valley-level view, use the Pfaffenthal lift and walk to a public vantage point below."
+    },
+    "fr": {
+      "history": "Ouvert en 1966, le pont rouge en acier relie la ville haute au Kirchberg au-dessus de l’Alzette. Ses béquilles inclinées se distinguent depuis la vallée.",
+      "photo": "Au Pfaffenthal, cadrez les appuis rouges devant le coteau.",
+      "route": "Traversez sur le trottoir piéton. Pour une vue depuis la vallée, prenez l’ascenseur du Pfaffenthal et gagnez un point de vue public en contrebas."
+    },
+    "de": {
+      "history": "Die 1966 eröffnete rote Stahlbrücke verbindet Oberstadt und Kirchberg über dem Alzette-Tal. Von unten sind ihre schrägen Stützen gut erkennbar.",
+      "photo": "Fotografieren Sie die roten Stützen vom Pfaffenthal aus vor dem Hang.",
+      "route": "Überqueren Sie die Brücke auf dem Gehweg. Für die Talperspektive fahren Sie mit dem Pfaffenthal-Aufzug hinunter."
+    }
+  },
+  "holy-ghost-citadel": {
+    "en": {
+      "history": "Vauban transformed the plateau into a citadel after the French capture of Luxembourg in 1684. The modern judicial quarter occupies much of the upper ground.",
+      "photo": "At the public plateau edge, frame the Rham plateau beyond the valley and keep the parapet in the foreground.",
+      "route": "Approach through the Cité judiciaire, walk to the public terrace and locate the lift down to Grund before returning."
+    },
+    "fr": {
+      "history": "Vauban transforme le plateau en citadelle après la prise de Luxembourg par les Français en 1684. La Cité judiciaire occupe une grande partie du plateau.",
+      "photo": "Depuis le bord public, cadrez le Rham au-delà de la vallée avec le parapet au premier plan.",
+      "route": "Arrivez par la Cité judiciaire, rejoignez la terrasse publique et repérez l’ascenseur du Grund avant le retour."
+    },
+    "de": {
+      "history": "Vauban baute das Plateau nach der französischen Einnahme Luxemburgs 1684 zur Zitadelle um. Heute nimmt das Justizviertel einen großen Teil der Hochfläche ein.",
+      "photo": "Fotografieren Sie das Rham-Plateau vom öffentlichen Rand mit der Brüstung im Vordergrund.",
+      "route": "Gehen Sie durch das Justizviertel zur öffentlichen Terrasse und halten Sie vor der Rückkehr nach dem Aufzug zum Grund Ausschau."
+    }
+  },
+  "letzebuerg-city-museum": {
+    "en": {
+      "history": "The museum brings together four historic houses on Rue du Saint-Esprit. Its glass lift links floors built against the rock.",
+      "photo": "From the street, frame the entrance alongside the adjoining older façades.",
+      "route": "Enter on Rue du Saint-Esprit, start with the city models and take the glass lift between the galleries."
+    },
+    "fr": {
+      "history": "Le musée réunit quatre maisons historiques de la rue du Saint-Esprit. Son ascenseur vitré relie les étages adossés au rocher.",
+      "photo": "Depuis la rue, cadrez l’entrée avec les façades anciennes voisines.",
+      "route": "Entrez rue du Saint-Esprit, commencez par les maquettes de la ville puis prenez l’ascenseur vitré entre les salles."
+    },
+    "de": {
+      "history": "Das Museum verbindet vier historische Häuser an der Rue du Saint-Esprit. Der Glasaufzug erschließt die an den Fels gebauten Etagen.",
+      "photo": "Fotografieren Sie den Eingang zusammen mit den benachbarten alten Fassaden.",
+      "route": "Beginnen Sie an der Rue du Saint-Esprit mit den Stadtmodellen und nutzen Sie den Glasaufzug zwischen den Galerien."
+    }
+  },
+  "viaduct": {
+    "en": {
+      "history": "The stone Passerelle opened in 1861 to connect the city and the station. Its long row of arches gives it a distinctive profile above the Pétrusse.",
+      "photo": "From a valley path with a clear view, frame several arches together.",
+      "route": "Start near Avenue de la Gare, cross the bridge on the pavement and use a signed descent if you want the valley perspective."
+    },
+    "fr": {
+      "history": "La Passerelle en pierre ouvre en 1861 pour relier la ville à la gare. Sa succession d’arches dessine sa silhouette au-dessus de la Pétrusse.",
+      "photo": "Depuis un chemin dégagé de la vallée, cadrez plusieurs arches ensemble.",
+      "route": "Partez de l’avenue de la Gare, traversez sur le trottoir puis suivez une descente signalée pour la vue depuis la vallée."
+    },
+    "de": {
+      "history": "Die steinerne Passerelle verbindet seit 1861 die Stadt mit dem Bahnhof. Ihre lange Bogenreihe prägt das Pétrusse-Tal.",
+      "photo": "Nehmen Sie von einem freien Talweg mehrere Bögen gemeinsam auf.",
+      "route": "Beginnen Sie an der Avenue de la Gare, queren Sie die Brücke auf dem Gehweg und folgen Sie für die Talperspektive einem markierten Abstieg."
+    }
+  },
+  "mudam": {
+    "en": {
+      "history": "I. M. Pei designed the museum beside Fort Thüngen. Stone walls and angled glass roofs connect the contemporary building with its historic setting.",
+      "photo": "From the park approach, use the fort walls as the foreground for the glass roof.",
+      "route": "Walk in from Philharmonie–Mudam through Park Dräi Eechelen. Inside, use the central hall to orient yourself before choosing galleries."
+    },
+    "fr": {
+      "history": "I. M. Pei a conçu le musée à côté du fort Thüngen. Les murs de pierre et les verrières obliques dialoguent avec les fortifications.",
+      "photo": "Depuis l’allée du parc, placez les murs du fort au premier plan de la verrière.",
+      "route": "Depuis Philharmonie–Mudam, traversez le parc Dräi Eechelen. Dans le musée, repérez les salles depuis le hall central."
+    },
+    "de": {
+      "history": "I. M. Pei entwarf das Museum neben Fort Thüngen. Steinmauern und schräge Glasdächer beziehen sich auf das historische Umfeld.",
+      "photo": "Nutzen Sie vom Parkweg die Festungsmauern als Vordergrund für das Glasdach.",
+      "route": "Gehen Sie von Philharmonie–Mudam durch den Park Dräi Eechelen und orientieren Sie sich im Museum zuerst in der zentralen Halle."
+    }
+  },
+  "muerbelsmillen": {
+    "en": {
+      "history": "The former Pfaffenthal mill preserves equipment linked to mustard production. The machinery makes the stages of processing visible.",
+      "photo": "From Rue Mohrfels, frame the mill frontage with the narrow street in view.",
+      "route": "Locate the entrance on Rue Mohrfels, start with the machinery when open and follow the valley streets toward the panoramic lift."
+    },
+    "fr": {
+      "history": "L’ancien moulin du Pfaffenthal conserve des machines liées à la fabrication de la moutarde. Elles permettent de suivre les étapes de production.",
+      "photo": "Depuis la rue Mohrfels, cadrez le moulin et la rue étroite.",
+      "route": "Repérez l’entrée rue Mohrfels, commencez par les machines si le moulin est ouvert, puis suivez les rues du fond de vallée vers l’ascenseur panoramique."
+    },
+    "de": {
+      "history": "Die ehemalige Mühle im Pfaffenthal bewahrt Geräte zur Senfherstellung. An ihnen lassen sich die Verarbeitungsschritte ablesen.",
+      "photo": "Nehmen Sie die Mühle von der Rue Mohrfels zusammen mit der schmalen Straße auf.",
+      "route": "Suchen Sie den Eingang an der Rue Mohrfels, beginnen Sie bei geöffnetem Haus mit den Maschinen und folgen Sie den Talstraßen zum Panoramaaufzug."
+    }
+  },
+  "musee-drai-eechelen": {
+    "en": {
+      "history": "The museum occupies part of Fort Thüngen. The acorn finials atop its three towers explain the name Dräi Eechelen.",
+      "photo": "From the approach in Park Dräi Eechelen, line up the three acorn-topped towers before moving closer.",
+      "route": "Approach through the park, circle the visible exterior and enter the museum to trace the fortress’s successive phases."
+    },
+    "fr": {
+      "history": "Le musée occupe une partie du fort Thüngen. Les glands au sommet de ses trois tours expliquent le nom Dräi Eechelen.",
+      "photo": "Depuis l’allée du parc, alignez les trois tours coiffées de glands avant d’approcher.",
+      "route": "Arrivez par le parc, longez les parties visibles du fort et entrez au musée pour suivre les étapes de construction."
+    },
+    "de": {
+      "history": "Das Museum nutzt einen Teil des Forts Thüngen. Die Eicheln auf den drei Türmen erklären den Namen Dräi Eechelen.",
+      "photo": "Richten Sie vom Parkweg alle drei Eicheltürme im Bild aus.",
+      "route": "Kommen Sie durch den Park, folgen Sie dem zugänglichen Außenbereich und verfolgen Sie drinnen die Bauphasen der Festung."
+    }
+  },
+  "national-library": {
+    "en": {
+      "history": "The purpose-built Kirchberg library opened in 2019. Its contemporary façade faces Avenue John F. Kennedy, with public reading and exhibition spaces inside.",
+      "photo": "Use the public forecourt to frame the entrance and the length of the façade.",
+      "route": "Approach from Avenue John F. Kennedy, check the visitor desk and follow the signs to the exhibition or public reading area."
+    },
+    "fr": {
+      "history": "La bibliothèque du Kirchberg, construite pour cet usage, ouvre en 2019. Sa façade contemporaine donne sur l’avenue John F. Kennedy et abrite des espaces de lecture et d’exposition.",
+      "photo": "Depuis le parvis public, cadrez le portail dans la longueur de la façade.",
+      "route": "Arrivez par l’avenue John F. Kennedy, passez à l’accueil puis suivez les panneaux vers l’exposition ou les espaces de lecture."
+    },
+    "de": {
+      "history": "Die eigens errichtete Nationalbibliothek auf dem Kirchberg eröffnete 2019. Ihre moderne Fassade liegt an der Avenue John F. Kennedy; drinnen gibt es Lese- und Ausstellungsbereiche.",
+      "photo": "Nehmen Sie vom Vorplatz den Eingang und die Länge der Fassade auf.",
+      "route": "Kommen Sie von der Avenue John F. Kennedy, fragen Sie am Empfang und folgen Sie den Hinweisen zur Ausstellung oder zum Lesebereich."
+    }
+  },
+  "nationalmusee": {
+    "en": {
+      "history": "The museum joins historical buildings around the Fish Market to modern galleries cut into the rock. Its collections range from archaeology to fine art.",
+      "photo": "At the Fish Market, frame the modern entrance against the old buildings around the square.",
+      "route": "Enter from the square, choose the archaeology levels below or the upper art galleries, then return to the same exit for the old town."
+    },
+    "fr": {
+      "history": "Le musée relie les bâtiments historiques du Marché-aux-Poissons à des salles modernes creusées dans la roche. Il présente de l’archéologie et des beaux-arts.",
+      "photo": "Depuis la place, cadrez l’entrée moderne avec les bâtiments anciens autour.",
+      "route": "Entrez par la place, choisissez les niveaux archéologiques en sous-sol ou les salles d’art en hauteur, puis ressortez par la même entrée."
+    },
+    "de": {
+      "history": "Das Museum verbindet historische Häuser am Fischmarkt mit modernen, in den Fels gebauten Galerien. Die Sammlungen reichen von Archäologie bis zu bildender Kunst.",
+      "photo": "Fotografieren Sie den modernen Eingang zusammen mit den älteren Häusern am Fischmarkt.",
+      "route": "Betreten Sie das Museum vom Platz und wählen Sie die tieferen Archäologie-Etagen oder die oberen Kunstgalerien."
+    }
+  },
+  "naturmusee": {
+    "en": {
+      "history": "The museum occupies the former Saint-Jean hospice in Grund. Its historical entrance opens onto collections about the natural world.",
+      "photo": "From Rue Münster, frame the entrance portal; leave the narrow pedestrian approach clear.",
+      "route": "Take the Grund lift down, follow Rue Münster to the museum and continue to Neimënster after your visit."
+    },
+    "fr": {
+      "history": "Le musée occupe l’ancien hospice Saint-Jean dans le Grund. Son portail historique donne accès à des collections consacrées à la nature.",
+      "photo": "Cadrez le portail depuis la rue Münster sans gêner le passage étroit.",
+      "route": "Descendez par l’ascenseur du Grund, suivez la rue Münster jusqu’au musée, puis poursuivez vers Neimënster."
+    },
+    "de": {
+      "history": "Das Museum nutzt das ehemalige Hospiz Saint-Jean im Grund. Hinter dem historischen Portal liegen naturkundliche Sammlungen.",
+      "photo": "Fotografieren Sie das Portal von der Rue Münster aus und halten Sie den schmalen Durchgang frei.",
+      "route": "Fahren Sie mit dem Grund-Aufzug hinunter, folgen Sie der Rue Münster zum Museum und gehen Sie anschließend zur Abtei weiter."
+    }
+  },
+  "neimenster": {
+    "en": {
+      "history": "The former Benedictine abbey became a cultural centre after later uses that included a prison. The courtyard reveals its setting between the river and the rock.",
+      "photo": "From the public courtyard, frame the long abbey wings against the cliff above.",
+      "route": "Enter from Rue Münster, cross the courtyard and follow signs for the current exhibitions or performance entrances."
+    },
+    "fr": {
+      "history": "L’ancienne abbaye bénédictine est devenue un centre culturel après avoir notamment servi de prison. La cour montre sa position entre rivière et falaise.",
+      "photo": "Depuis la cour publique, cadrez les longues ailes sur fond de falaise.",
+      "route": "Entrez rue Münster, traversez la cour et suivez les panneaux vers les expositions ou les salles de spectacle."
+    },
+    "de": {
+      "history": "Die ehemalige Benediktinerabtei, zeitweise Gefängnis, ist heute Kulturzentrum. Im Hof wird ihre Lage zwischen Fluss und Fels deutlich.",
+      "photo": "Fotografieren Sie die langen Abteiflügel vom öffentlichen Hof vor der Felswand.",
+      "route": "Betreten Sie die Anlage über die Rue Münster, queren Sie den Hof und folgen Sie den Hinweisen zu Ausstellungen oder Veranstaltungen."
+    }
+  },
+  "pfaffenthal-elevator": {
+    "en": {
+      "history": "The public lift connects Ville-Haute and Pfaffenthal across around 60 metres of elevation. The glazed upper walkway lets you see the valley before descending.",
+      "photo": "From the upper viewing area, frame the valley through the glass and step aside to let passengers pass.",
+      "route": "Start in Parc Pescatore, cross the glazed walkway, ride down and leave on Rue du Pont for the valley streets."
+    },
+    "fr": {
+      "history": "L’ascenseur public relie la Ville-Haute et le Pfaffenthal sur environ 60 mètres de dénivelé. La passerelle vitrée offre une vue sur la vallée avant la descente.",
+      "photo": "Depuis le belvédère supérieur, cadrez la vallée à travers la vitre en laissant passer les voyageurs.",
+      "route": "Partez du parc Pescatore, traversez la passerelle vitrée, descendez et sortez rue du Pont."
+    },
+    "de": {
+      "history": "Der öffentliche Aufzug überwindet rund 60 Höhenmeter zwischen Oberstadt und Pfaffenthal. Vom verglasten oberen Steg sehen Sie vor der Talfahrt ins Tal.",
+      "photo": "Fotografieren Sie vom oberen Aussichtspunkt durch die Scheibe und lassen Sie Fahrgäste passieren.",
+      "route": "Beginnen Sie im Parc Pescatore, queren Sie den Glassteg, fahren Sie hinunter und verlassen Sie den Aufzug an der Rue du Pont."
+    }
+  },
+  "philharmonie-luxembourg": {
+    "en": {
+      "history": "Christian de Portzamparc designed the concert hall on Place de l’Europe. Its slender columns curve around the oval building.",
+      "photo": "Stand across Place de l’Europe for the full colonnade, then move to one side to show its repeating rhythm.",
+      "route": "Get off at Philharmonie–Mudam, cross the square and follow the entrance indicated on your ticket for a concert."
+    },
+    "fr": {
+      "history": "Christian de Portzamparc a conçu la salle de concert de la place de l’Europe. Ses colonnes fines enveloppent le bâtiment ovale.",
+      "photo": "Cadrez toute la colonnade depuis l’autre côté de la place, puis décalez-vous pour montrer la répétition des colonnes.",
+      "route": "Descendez à Philharmonie–Mudam, traversez la place et suivez l’entrée indiquée sur votre billet si vous assistez à un concert."
+    },
+    "de": {
+      "history": "Christian de Portzamparc entwarf den Konzertsaal an der Place de l’Europe. Schlanke Säulen umgeben den ovalen Bau.",
+      "photo": "Fotografieren Sie die gesamte Kolonnade von der anderen Platzseite und wechseln Sie dann zur Seite, um die Säulenreihe zu betonen.",
+      "route": "Steigen Sie an Philharmonie–Mudam aus, queren Sie den Platz und nutzen Sie für Konzerte den Eingang auf Ihrer Karte."
+    }
+  },
+  "place-darmes": {
+    "en": {
+      "history": "The old town square long served as a gathering place. The bandstand, terraces and Cercle Cité give the square three distinct edges to explore.",
+      "photo": "Stand on an open edge and frame the bandstand with Cercle Cité behind it.",
+      "route": "Walk the perimeter past the terraces, cross toward the bandstand and pause at the civic façade."
+    },
+    "fr": {
+      "history": "Cette place de la vieille ville sert depuis longtemps de lieu de rassemblement. Le kiosque, les terrasses et le Cercle Cité structurent ses abords.",
+      "photo": "Depuis un bord dégagé, cadrez le kiosque avec le Cercle Cité derrière.",
+      "route": "Longez les terrasses, traversez vers le kiosque puis arrêtez-vous devant la façade du Cercle Cité."
+    },
+    "de": {
+      "history": "Der Altstadtplatz dient seit Langem als Treffpunkt. Musikpavillon, Terrassen und Cercle Cité prägen seine unterschiedlichen Seiten.",
+      "photo": "Fotografieren Sie den Pavillon vom freien Platzrand mit Cercle Cité im Hintergrund.",
+      "route": "Gehen Sie an den Terrassen entlang, queren Sie zum Pavillon und halten Sie vor der Fassade von Cercle Cité an."
+    }
+  },
+  "place-de-clairefontaine": {
+    "en": {
+      "history": "The square takes its name from a former refuge of the Abbey of Clairefontaine. Today the statue of Grand Duchess Charlotte forms its centrepiece.",
+      "photo": "Take a few steps around the monument to choose a clear building backdrop for the statue.",
+      "route": "Walk from Rue Notre-Dame to the statue, circle its base on the public paving and continue toward the palace."
+    },
+    "fr": {
+      "history": "La place tire son nom d’un ancien refuge de l’abbaye de Clairefontaine. La statue de la grande-duchesse Charlotte en occupe le centre.",
+      "photo": "Déplacez-vous autour du monument pour choisir une façade dégagée derrière la statue.",
+      "route": "Depuis la rue Notre-Dame, rejoignez la statue, faites le tour du socle sur le pavage public puis continuez vers le palais."
+    },
+    "de": {
+      "history": "Der Platz ist nach einer ehemaligen Zuflucht der Abtei Clairefontaine benannt. In seiner Mitte steht die Statue der Großherzogin Charlotte.",
+      "photo": "Gehen Sie einige Schritte um das Denkmal, um einen freien Fassadenhintergrund zu finden.",
+      "route": "Gehen Sie von der Rue Notre-Dame zur Statue, umrunden Sie den Sockel und setzen Sie den Weg zum Palais fort."
+    }
+  },
+  "place-de-la-constitution": {
+    "en": {
+      "history": "The square occupies the former Beck bastion above the Pétrusse. The Gëlle Fra memorial rises above the open terrace.",
+      "photo": "Use the terrace edge to frame the bridge and valley, then face the obelisk for a portrait of the square.",
+      "route": "Arrive from Boulevard Roosevelt, pause at Gëlle Fra and follow the public edge to the view of the Adolphe Bridge."
+    },
+    "fr": {
+      "history": "La place occupe l’ancien bastion Beck au-dessus de la Pétrusse. Le monument de la Gëlle Fra domine la terrasse.",
+      "photo": "Cadrez le pont et la vallée depuis le bord, puis tournez-vous vers l’obélisque pour photographier la place.",
+      "route": "Arrivez du boulevard Roosevelt, arrêtez-vous à la Gëlle Fra et longez le bord public jusqu’à la vue sur le pont Adolphe."
+    },
+    "de": {
+      "history": "Der Platz liegt auf der ehemaligen Bastion Beck über der Pétrusse. Das Denkmal Gëlle Fra ragt über die Terrasse.",
+      "photo": "Fotografieren Sie Brücke und Tal vom Terrassenrand und wenden Sie sich dann zum Obelisken.",
+      "route": "Kommen Sie vom Boulevard Roosevelt, halten Sie bei Gëlle Fra an und folgen Sie dem öffentlichen Rand zum Blick auf die Adolphe-Brücke."
+    }
+  },
+  "place-de-paris": {
+    "en": {
+      "history": "Place de Paris sits on Avenue de la Liberté in the station district. The tram corridor, café terraces and surrounding façades show how the square works as a local meeting place.",
+      "photo": "Photograph a frontage from the pedestrian side, using the tram as foreground without stepping onto the tracks.",
+      "route": "Start at the Place de Paris tram stop, walk along the terraces and continue downhill toward the station."
+    },
+    "fr": {
+      "history": "La place de Paris se trouve sur l’avenue de la Liberté dans le quartier de la Gare. Tram, terrasses et façades en font un lieu de rencontre du quartier.",
+      "photo": "Depuis l’espace piéton, cadrez une façade avec le tram au premier plan sans vous engager sur les rails.",
+      "route": "Partez de l’arrêt Place de Paris, longez les terrasses puis descendez vers la gare."
+    },
+    "de": {
+      "history": "Die Place de Paris liegt an der Avenue de la Liberté im Bahnhofsviertel. Tramtrasse, Terrassen und Fassaden prägen den Treffpunkt.",
+      "photo": "Fotografieren Sie eine Fassade vom Fußgängerbereich aus mit der Tram im Vordergrund und bleiben Sie abseits der Gleise.",
+      "route": "Beginnen Sie an der Tramhaltestelle Place de Paris, gehen Sie an den Terrassen entlang und dann hinunter zum Bahnhof."
+    }
+  },
+  "rham-plateau": {
+    "en": {
+      "history": "Former military buildings and restored fortifications mark the Rham Plateau. Parts of the old barracks are now used by the Op der Rhum residence.",
+      "photo": "From the public path facing the old town, frame the Corniche across the Alzette with the slope below.",
+      "route": "Follow the signed Wenzel approach from Grund, use the public paths near the fortifications and return to the valley without crossing residential entrances."
+    },
+    "fr": {
+      "history": "D’anciens bâtiments militaires et des fortifications restaurées marquent le plateau du Rham. Une partie des casernes abrite aujourd’hui la résidence Op der Rhum.",
+      "photo": "Depuis le chemin public face à la vieille ville, cadrez la Corniche au-delà de l’Alzette avec le coteau au premier plan.",
+      "route": "Suivez le parcours Wenzel depuis le Grund, empruntez les chemins publics près des fortifications puis redescendez sans passer par les accès résidentiels."
+    },
+    "de": {
+      "history": "Ehemalige Militärgebäude und restaurierte Festungsanlagen prägen das Rham-Plateau. Teile der Kasernen nutzt heute die Seniorenresidenz Op der Rhum.",
+      "photo": "Fotografieren Sie die Corniche vom öffentlichen Weg aus über der Alzette mit dem Hang im Vordergrund.",
+      "route": "Folgen Sie vom Grund dem Wenzel-Weg, bleiben Sie bei der Festung auf öffentlichen Wegen und lassen Sie die Wohnzugänge frei."
+    }
+  },
+  "st-michaels-church": {
+    "en": {
+      "history": "A church has stood near this spot since medieval times. The present building reflects later rebuilding, with a compact nave and a tower above Rue Sigefroi.",
+      "photo": "From the Fish Market approach, frame the tower with the adjoining old-town buildings.",
+      "route": "Follow Rue Sigefroi from the Fish Market, pause by the church and continue toward the Corniche after the visit."
+    },
+    "fr": {
+      "history": "Une église se trouve près de cet emplacement depuis le Moyen Âge. L’édifice actuel résulte de reconstructions, avec une nef compacte et une tour au-dessus de la rue Sigefroi.",
+      "photo": "Depuis le Marché-aux-Poissons, cadrez la tour avec les bâtiments de la vieille ville.",
+      "route": "Suivez la rue Sigefroi, arrêtez-vous près de l’église puis poursuivez vers la Corniche après la visite."
+    },
+    "de": {
+      "history": "Seit dem Mittelalter steht in dieser Gegend eine Kirche. Der heutige Bau entstand durch spätere Umbauten und hat ein kompaktes Schiff mit einem Turm über der Rue Sigefroi.",
+      "photo": "Nehmen Sie den Turm vom Fischmarkt zusammen mit den benachbarten Altstadthäusern auf.",
+      "route": "Folgen Sie der Rue Sigefroi, halten Sie an der Kirche und gehen Sie anschließend zur Corniche."
+    }
+  },
+  "place-guillaume-ii": {
+    "en": {
+      "history": "The square occupies the site of a former Franciscan convent. The city hall and equestrian statue of William II anchor its present layout.",
+      "photo": "Stand at a clear corner and align the statue with the city hall frontage.",
+      "route": "Enter from Rue Notre-Dame, circle the equestrian statue and cross toward the city hall, using the perimeter on market days."
+    },
+    "fr": {
+      "history": "La place occupe l’emplacement d’un ancien couvent franciscain. L’hôtel de ville et la statue équestre de Guillaume II structurent son aménagement actuel.",
+      "photo": "Depuis un angle dégagé, alignez la statue avec la façade de l’hôtel de ville.",
+      "route": "Entrez par la rue Notre-Dame, contournez la statue et traversez vers l’hôtel de ville en longeant le bord les jours de marché."
+    },
+    "de": {
+      "history": "Der Platz liegt auf dem Gelände eines ehemaligen Franziskanerklosters. Rathaus und Reiterstandbild Wilhelms II. prägen die heutige Anlage.",
+      "photo": "Richten Sie von einer freien Ecke die Statue und die Rathausfassade gemeinsam aus.",
+      "route": "Kommen Sie von der Rue Notre-Dame, umrunden Sie das Reiterstandbild und gehen Sie zum Rathaus. Nutzen Sie an Markttagen den Platzrand."
+    }
+  }
+}

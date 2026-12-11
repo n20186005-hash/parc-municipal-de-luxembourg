@@ -1,6 +1,14 @@
 import { useTranslations, useLocale, useMessages } from 'next-intl';
-import { nearbyPath, nearbyPlaces } from '@/content/nearby';
+import { nearbyPath, nearbyPlaces, nearbyRoot } from '@/content/nearby';
 import { localPath, type Locale } from '@/config/site';
+
+const walkingTitle = {
+  en: 'Explore nearby on foot',
+  fr: 'Explorer les environs à pied',
+  de: 'Die Umgebung zu Fuß erkunden',
+};
+
+const featured = ['villa-vauban', 'adolphe-bridge', 'chemin-de-la-corniche', 'pfaffenthal-elevator', 'mudam', 'neimenster'];
 
 type Item = { name: string; desc: string };
 
@@ -39,8 +47,9 @@ export default function NearbySection() {
           ))}
         </div>
 
-        <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
-          {nearbyPlaces.slice(0, 4).map((place) => (
+        <h3 className="font-display text-xl font-semibold mt-8" style={{ color: 'var(--text-primary)' }}>{walkingTitle[locale]}</h3>
+        <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+          {featured.map((slug) => nearbyPlaces.find((place) => place.slug === slug)!).map((place) => (
             <li key={place.slug}>
               <a href={localPath(locale, nearbyPath(place.slug))} className="text-sm font-medium hover:underline" style={{ color: 'var(--accent)' }}>
                 {place.names[locale]}
@@ -51,7 +60,7 @@ export default function NearbySection() {
 
         <div className="mt-8">
           <a
-            href={localPath(locale, '/nearby-attractions')}
+            href={localPath(locale, nearbyRoot)}
             className="inline-flex items-center gap-2 text-sm font-medium hover:underline"
             style={{ color: 'var(--accent)' }}
           >

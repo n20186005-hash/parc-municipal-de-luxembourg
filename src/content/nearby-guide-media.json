@@ -1,0 +1,232 @@
+{
+  "villa-vauban": {
+    "coordinates": [
+      49.61309,
+      6.122546
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/9f6269e0-29bc-11eb-84f5-fbc000e93c03.jpg"
+  },
+  "adolphe-bridge": {
+    "coordinates": [
+      49.608535,
+      6.126893
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/02b5a990-fdae-11ef-b434-bfc1ee1f7989.jpg"
+  },
+  "casino-luxembourg": {
+    "coordinates": [
+      49.609856,
+      6.127224
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/c3d802d0-29bc-11eb-828b-5b8c3685293a.jpg"
+  },
+  "notre-dame-cathedral": {
+    "coordinates": [
+      49.609651,
+      6.131554
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/c429ba00-29bc-11eb-b804-e504cfcc82d1.jpg"
+  },
+  "central-railway-station": {
+    "coordinates": [
+      49.60013,
+      6.134024
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/7f3e3ad0-5cfa-11ec-8b0b-238ff48e4337.jpg"
+  },
+  "cercle-cite-city-palace": {
+    "coordinates": [
+      49.611395,
+      6.130059
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/c345e060-29bc-11eb-885f-ebfcf380af6e.jpg"
+  },
+  "champ-du-glacis": {
+    "coordinates": [
+      49.616566,
+      6.123793
+    ],
+    "extraPhoto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Schueberfouer_Luxembourg.jpg/960px-Schueberfouer_Luxembourg.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Schueberfouer_Luxembourg.jpg",
+    "photoCredit": "Photodudau / Wikimedia Commons"
+  },
+  "chemin-de-la-corniche": {
+    "coordinates": [
+      49.610821,
+      6.134764
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/c267fed0-29bc-11eb-ab31-5704437d2478.jpg"
+  },
+  "europa-experience-luxembourg": {
+    "coordinates": [
+      49.621071,
+      6.148334
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/cf35fca0-1378-11ef-9df2-7d75a4a6c4db.jpg"
+  },
+  "court-of-justice": {
+    "coordinates": [
+      49.62145,
+      6.141095
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/c361d790-7039-11eb-b947-3f79791b2f2c.jpg"
+  },
+  "fish-market": {
+    "coordinates": [
+      49.611387,
+      6.133905
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/bc9efee0-29bc-11eb-9ff9-e194c3393879.jpg"
+  },
+  "grand-ducal-palace": {
+    "coordinates": [
+      49.610918,
+      6.132626
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/02a1a700-5fbe-11eb-befc-f7c2b8e6b8c1.jpg"
+  },
+  "grand-duchess-charlotte-bridge": {
+    "coordinates": [
+      49.617923,
+      6.132406
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/bb2d13b0-29bc-11eb-a853-ad8b68c4b013.jpg"
+  },
+  "holy-ghost-citadel": {
+    "coordinates": [
+      49.607201,
+      6.135723
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/ba691b60-29bc-11eb-9159-ade21af124a5.jpg"
+  },
+  "letzebuerg-city-museum": {
+    "coordinates": [
+      49.610038,
+      6.133588
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/b3c33c70-29bc-11eb-811d-cb095b9b7c35.jpg"
+  },
+  "viaduct": {
+    "coordinates": [
+      49.606055,
+      6.133605
+    ],
+    "extraPhoto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Luxbg_Passerelle_Al_Br%C3%A9ck_01.jpg/960px-Luxbg_Passerelle_Al_Br%C3%A9ck_01.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Luxbg_Passerelle_Al_Br%C3%A9ck_01.jpg",
+    "photoCredit": "Cayambe / Wikimedia Commons"
+  },
+  "mudam": {
+    "coordinates": [
+      49.616999,
+      6.140336
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/b23224c0-29bc-11eb-9cb0-85e87df7b860.jpg"
+  },
+  "muerbelsmillen": {
+    "coordinates": [
+      49.612708,
+      6.134702
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/1da9a580-ce63-11ef-8000-e95086aee302.jpg"
+  },
+  "musee-drai-eechelen": {
+    "coordinates": [
+      49.616675,
+      6.139506
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/b19a5060-29bc-11eb-8a5d-95141d95a544.jpg"
+  },
+  "national-library": {
+    "coordinates": [
+      49.628789,
+      6.164986
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/36ab63e0-d394-11ed-95ce-b117bd343d2e.jpg"
+  },
+  "nationalmusee": {
+    "coordinates": [
+      49.611486,
+      6.133559
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/b0d84a00-29bc-11eb-b5fe-2546cd84cb92.jpg"
+  },
+  "naturmusee": {
+    "coordinates": [
+      49.609751,
+      6.135664
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/b0a481b0-29bc-11eb-906e-fb19df48b43b.jpg"
+  },
+  "neimenster": {
+    "coordinates": [
+      49.610532,
+      6.136391
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/b063be20-29bc-11eb-a874-1d1314a6159d.jpg"
+  },
+  "pfaffenthal-elevator": {
+    "coordinates": [
+      49.615713,
+      6.130635
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/ae736590-29bc-11eb-b4db-7b3bd944ff44.jpg"
+  },
+  "philharmonie-luxembourg": {
+    "coordinates": [
+      49.618773,
+      6.142537
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/a96f6f80-29bc-11eb-9778-9fafd1385be3.jpg"
+  },
+  "place-darmes": {
+    "coordinates": [
+      49.611314,
+      6.12927
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/a8c6ba90-29bc-11eb-97ec-751904393429.jpg"
+  },
+  "place-de-clairefontaine": {
+    "coordinates": [
+      49.609858,
+      6.132509
+    ],
+    "extraPhoto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Place_de_Clairefontaine_15SEP12.jpg/960px-Place_de_Clairefontaine_15SEP12.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Place_de_Clairefontaine_15SEP12.jpg",
+    "photoCredit": "Jwh / Wikimedia Commons"
+  },
+  "place-de-la-constitution": {
+    "coordinates": [
+      49.609327,
+      6.129299
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/f03cafc0-2f36-11f1-87d0-bf420779212f.jpg"
+  },
+  "place-de-paris": {
+    "coordinates": [
+      49.603717,
+      6.131393
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/fa1fe970-0655-11ec-9641-c5de4f6108e1.jpg"
+  },
+  "rham-plateau": {
+    "coordinates": [
+      49.609527,
+      6.138556
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/a7639080-29bc-11eb-9089-a1997128c40c.jpg"
+  },
+  "st-michaels-church": {
+    "coordinates": [
+      49.611252,
+      6.134805
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/a35b6a20-29bc-11eb-8f0d-79e3f3e969ef.jpg"
+  },
+  "place-guillaume-ii": {
+    "coordinates": [
+      49.610694,
+      6.13082
+    ],
+    "extraPhoto": "https://assets.app.luxembourg-city.com/data/thumbs/9ea16ac0-29bc-11eb-8c25-a1f828ed9a8f.jpg"
+  }
+}

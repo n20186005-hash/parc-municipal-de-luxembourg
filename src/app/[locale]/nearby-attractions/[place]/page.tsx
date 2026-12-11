@@ -4,6 +4,7 @@ import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { LOCALES, localeUrl, localPath, type Locale } from '@/config/site';
+import { getNearbyGuide } from '@/content/nearby-guide';
 import { nearbyPath, nearbyPlaces, nearbyRoot, nearbyVisit, visitCopy } from '@/content/nearby';
 import { buildAlternates, buildBreadcrumbJsonLd, buildFaqJsonLd, jsonLdScript } from '@/lib/seo';
 
@@ -39,11 +40,16 @@ export default async function NearbyPlacePage(props: Props) {
   const { locale, place, url, name, copy } = await resolveVisit(props);
   setRequestLocale(locale);
   const visit = nearbyVisit(place, locale);
+  const guide = getNearbyGuide(place.slug, locale);
+  const [latitude, longitude] = guide.coordinates;
+  const mapEmbed = `https://maps.google.com/maps?q=${latitude},${longitude}&output=embed`;
+  const faq = [...guide.faq, ...visit.faq.filter((item) => item.q !== copy.stayQuestion && item.q !== copy.routeQuestion)];
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
     '@id': `${url}#place`,
-    name, url, description: place.description[locale], image: place.photo, hasMap: visit.map.link,
+    name, url, description: place.description[locale], image: guide.extraPhoto ? [place.photo, guide.extraPhoto] : [place.photo], hasMap: visit.map.link,
+    geo: { '@type': 'GeoCoordinates', latitude, longitude },
     address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Luxembourg', addressCountry: 'LU' },
     sameAs: [place.source],
   };
@@ -52,7 +58,7 @@ export default async function NearbyPlacePage(props: Props) {
     { name: copy.directory, url: localeUrl(locale, nearbyRoot) },
     { name, url },
   ]);
-  const data = [schema, breadcrumbs, buildFaqJsonLd(visit.faq, locale, url)];
+  const data = [schema, breadcrumbs, buildFaqJsonLd(faq, locale, url)];
   const heading = 'font-display text-2xl sm:text-3xl font-semibold mb-3';
   const link = 'font-medium underline underline-offset-4';
   const venue = place.website ?? place.source;
@@ -72,11 +78,11 @@ export default async function NearbyPlacePage(props: Props) {
             <div className="flex flex-wrap gap-x-6 gap-y-2 mb-6 text-sm" style={{ color: 'var(--accent)' }}>
               <a className={link} href={visit.map.link}>{copy.maps}</a>
               <a className={link} href={venue}>{copy.hours}</a>
-              <a className={link} href={visit.map.link}>{copy.reviews}</a>
+              <a className={link} href={visit.reviewsUrl}>{copy.reviews}</a>
             </div>
             {visit.rating && (
               <p className="mb-4 text-sm" style={{ color: 'var(--text-secondary)' }}>
-                <a className={link} href={visit.map.link}>
+                <a className={link} href={visit.reviewsUrl}>
                   {visit.rating.score}/5 · {visit.rating.count} {copy.reviewCount} · Google Maps
                 </a>
                 {' · '}{copy.ratingChecked} <time dateTime={visit.rating.dateIso}>{visit.rating.date}</time>
@@ -85,15 +91,15 @@ export default async function NearbyPlacePage(props: Props) {
             <figure>
               <img src={place.photo} alt={name} className="w-full rounded-xl aspect-[16/9] object-cover" />
               <figcaption className="mt-2 text-xs" style={{ color: 'var(--text-muted)' }}>
-                {name} · <a href={place.source} className={link}>Luxembourg City Tourist Office</a>
+                {name} · <a href={place.source} className={link}>{guide.copy.imageSource}</a>
               </figcaption>
             </figure>
           </div>
         </header>
 
         <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10 space-y-9 leading-relaxed">
-          <section>
-            <h2 className={heading}>{copy.about}</h2>
+          <section aria-labelledby="about-place" className="p-5 sm:p-7 rounded-xl" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
+            <h2 id="about-place" className={heading}>{guide.copy.about} {name}</h2>
             {place.operator && <p><strong>{copy.operator}</strong> · <a href={venue} className={link}>{place.operator}</a></p>}
             {visit.management && (
               <div className="mt-2">
@@ -105,7 +111,12 @@ export default async function NearbyPlacePage(props: Props) {
                 </ul>
               </div>
             )}
-            <p className="mt-2" style={{ color: 'var(--text-secondary)' }}>{place.description[locale]}</p>
+            <p className="mt-3" style={{ color: 'var(--text-secondary)' }}>{guide.history}</p>
+            <p className="mt-2 text-sm"><a className={link} href={place.source}>{guide.copy.imageSource}</a></p>
+          </section>
+          <section>
+            <h2 className={heading}>{guide.copy.history}</h2>
+            <p>{place.description[locale]}</p>
           </section>
           <section>
             <h2 className={heading}>{copy.facts}</h2>
@@ -123,9 +134,22 @@ export default async function NearbyPlacePage(props: Props) {
           <section>
             <h2 className={heading}>{copy.walk}</h2>
             <ol className="list-decimal pl-6 space-y-2">
-              <li>{copy.visit} {visit.address}.</li>
-              <li>{copy.continue} <a className={link} href={localPath(locale, nearbyPath(visit.related[0].slug))}>{visit.next}</a>.</li>
+              <li><strong>{guide.copy.arrival}</strong> · {visit.address}.</li>
+              <li>{guide.route}</li>
+              <li>{guide.copy.finish} <a className={link} href={localPath(locale, nearbyPath(visit.related[0].slug))}>{visit.next}</a>.</li>
             </ol>
+          </section>
+          <section>
+            <h2 className={heading}>{guide.copy.photo}</h2>
+            <p>{guide.photo}</p>
+            {guide.extraPhoto && (
+              <figure className="mt-4">
+                <img src={guide.extraPhoto} alt={name} loading="lazy" className="w-full max-h-96 rounded-xl object-cover" />
+                <figcaption className="mt-2 text-xs" style={{ color: 'var(--text-muted)' }}>
+                  {name} · <a href={guide.photoSource ?? place.source} className={link}>{guide.photoCredit ?? guide.copy.imageSource}</a>
+                </figcaption>
+              </figure>
+            )}
           </section>
           <section>
             <h2 className={heading}>{copy.stay}</h2>
@@ -134,7 +158,7 @@ export default async function NearbyPlacePage(props: Props) {
           <section>
             <h2 className={heading}>{copy.faq}</h2>
             <div className="space-y-3">
-              {visit.faq.map(({ q, a }) => (
+              {faq.map(({ q, a }) => (
                 <details key={q} className="rounded-xl p-4" style={{ background: 'var(--bg-tertiary)' }}>
                   <summary className="cursor-pointer font-medium">{q}</summary>
                   <p className="mt-2">{a}</p>
@@ -143,9 +167,13 @@ export default async function NearbyPlacePage(props: Props) {
             </div>
           </section>
           <section>
+            <h2 className={heading}>{guide.copy.reviews}</h2>
+            <p><a className={link} href={visit.reviewsUrl}>{copy.reviews} · Google Maps</a></p>
+          </section>
+          <section>
             <h2 className={heading}>{copy.transport} · {copy.maps}</h2>
-            <iframe src={visit.map.embed} title={`${name} · ${copy.maps}`} className="w-full h-72 rounded-xl border-0" loading="lazy" allowFullScreen />
-            <p className="mt-3">{visit.address} · <a className={link} href={visit.map.link}>{copy.maps}</a> · <a className={link} href={visit.map.link}>{copy.reviews}</a></p>
+            <iframe src={mapEmbed} title={`${name} · ${copy.maps}`} className="w-full h-72 rounded-xl border-0" loading="lazy" allowFullScreen />
+            <p className="mt-3">{visit.address} · <a className={link} href={visit.map.link}>{copy.maps}</a> · <a className={link} href={visit.reviewsUrl}>{copy.reviews}</a></p>
           </section>
           <section>
             <h2 className={heading}>{copy.other}</h2>

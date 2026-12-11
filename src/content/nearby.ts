@@ -184,11 +184,12 @@ export function nearbyVisit(place: Place, locale: Locale) {
   const address = `${place.address}, ${copy.city}`;
   const rating = ratingsBySlug[place.slug];
   const map = googlePlace(`${place.names.fr} ${place.address}, Luxembourg`);
-  if (rating) map.link = rating.url;
+
 
   return {
     access, hours, ticket, transport, stay, related, address, next, map,
     management: managementBySlug[place.slug],
+    reviewsUrl: rating?.url ?? map.link,
     rating: rating ? {
       score: new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(rating.score),
       count: new Intl.NumberFormat(locale).format(rating.count),
