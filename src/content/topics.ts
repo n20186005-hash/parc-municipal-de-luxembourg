@@ -3,7 +3,7 @@ import type { Locale } from '@/config/site';
 
 export type TopicFaq = { q: string; a: string };
 export type TopicFact = { label: string; value: string };
-export type TopicBlock = { heading: string; paragraphs: string[]; bullets?: string[] };
+export type TopicBlock = { id?: string; links?: { href: string; label: string }[]; heading: string; paragraphs: string[]; bullets?: string[] };
 
 export type TopicContent = {
   slug: TopicSlug;
@@ -654,13 +654,12 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
     en: {
       slug: 'events',
       meta: {
-        title: 'Events at Parc Municipal Luxembourg – Kinnekswiss Loves, Spillfest & Winter',
-        description:
-          'Events held in Parc Municipal de Luxembourg: the summer Kinnekswiss Loves programme, the Spillfest children\'s festival, concerts and the winter ice rink and Wanterpark — with dates and travel tips.',
+        title: 'Wanterpark Luxembourg 2026–27 & Kinnekswiss events',
+        description: 'Where to skate in Luxembourg City, which tram to take and when Wanterpark closes over Christmas. Compare the Kinnekswiss rink with the other Winterlights markets.',
       },
       hero: {
-        title: 'Events in the park',
-        subtitle: 'Kinnekswiss Loves, Spillfest, concerts and the winter programme',
+        title: 'Wanterpark and events on the Kinnekswiss',
+        subtitle: 'Winterlights · Kinnekswiss Loves · Spillfest',
       },
       intro: [
         'Parc Municipal de Luxembourg is one of the City of Luxembourg\'s main venues for free open-air events. Most of them happen on the Kinnekswiss, the big central lawn, which turns from picnic grass into a stage, a cinema or a sports pitch depending on the season.',
@@ -673,6 +672,41 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
         { label: 'Dates', value: 'Published annually on vdl.lu' },
       ],
       sections: [
+        {
+          id: 'wanterpark',
+          heading: 'Wanterpark 2026–27: ice rink and holiday hours',
+          paragraphs: [
+            'For outdoor skating, head to the Kinnekswiss meadow in Parc municipal de Luxembourg. From 20 November 2026 to 3 January 2027, the temporary rink shares the meadow with five food chalets. If only part of your group wants to skate, meet at the illuminated heart on Avenue Amélie before walking in together.',
+            'Sunday to Thursday: 11:00–21:00. Friday and Saturday: 11:00–22:00.',
+            '24 and 31 December: 11:00–18:00. Closed on 25 December.',
+            'These are the venue hours. Individual businesses may stay open an hour later on regular evenings. Plan your skating around the published closing time, even if the food stalls are still serving.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/christmas-markets/wanterpark', label: 'City of Luxembourg: Wanterpark programme' },
+            { href: '/kinnekswiss', label: 'Kinnekswiss meadow' },
+          ],
+        },
+        {
+          heading: 'Which stop should I use for the rink?',
+          paragraphs: [
+            'From Gare Centrale, take the T1 tram towards the city centre and stay on past Hamilius to Theater. The City also lists Faïencerie (-INL) for the tram and Fondation Pescatore for the bus. From Rond-Point Schuman or Avenue de la Porte-Neuve, follow the lights into the park.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/getting-winterlights-festival', label: 'Winterlights transport' },
+          ],
+        },
+        {
+          heading: 'Which Luxembourg Christmas market should I visit?',
+          paragraphs: [
+            'For gifts, start at the Lëtzebuerger Chrëschtmaart on Place d’Armes. For rides around the Gëlle Fra, choose the Wantermaart on Place de la Constitution. Both are served by Hamilius. If skating comes first, continue to Theater and save the squares for the return trip.',
+            'Near the station, the Niklosmaart is on Place de Paris. Sapin Royal has food and drinks on Place Émile Hamilius. For children’s workshops, check the separate Winterkids Village calendar on Place Guillaume II (19 December 2026 to 4 January 2027). Its last day falls after the rink closes for the season.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/christmas-markets', label: 'All six venues' },
+            { href: '/nearby-attractions/place-darmes', label: 'Place d’Armes market square' },
+            { href: '/nearby-attractions/place-de-la-constitution', label: 'Place de la Constitution' },
+          ],
+        },
         {
           heading: 'Kinnekswiss Loves (summer)',
           paragraphs: [
@@ -688,20 +722,12 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
           ],
         },
         {
-          heading: 'Winter: ice rink and Wanterpark',
-          paragraphs: [
-            'In winter the same lawn has hosted seasonal installations: an ice rink, the Wanterpark and the wider Winterlights programme that runs through the city around the Christmas markets. Dates and content vary from year to year.',
-            'Because these are winter events, they finish early in the evening and the surrounding paths can be wet or icy — sensible shoes help.',
-          ],
-        },
-        {
           heading: 'Practical notes for event days',
           paragraphs: [
             'On event days the park stays free, but it is much busier than usual and the lawn itself may be closed to casual use. The city advises arriving by public transport, and the tram makes that easy.',
           ],
           bullets: [
-            'Tram T1 to Hamilius or Stäreplaz/Étoile — free in standard class',
-            'Hamilius is the nearest car park; street parking is limited',
+            'Wanterpark: T1 to Theater or Faïencerie',
             'Check the current dates on vdl.lu before travelling',
             'Expect parts of the Kinnekswiss to be fenced off during set-up',
             'Bring something to sit on if you plan to stay on the grass',
@@ -713,20 +739,19 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
         { q: 'Are events in the park free?', a: 'Most of the city\'s open-air programming in the park is free, including Kinnekswiss Loves and Spillfest. Some concerts or special events may require a ticket.' },
         { q: 'When is Kinnekswiss Loves?', a: 'It runs during the summer months, with dates announced each year by the City of Luxembourg. Check the current programme on vdl.lu before planning your visit.' },
         { q: 'What is Spillfest?', a: 'Spillfest is the free children\'s play festival organised by the City of Luxembourg on the Kinnekswiss, with games, workshops and activity stands for families.' },
-        { q: 'Is there a Christmas market or ice rink in the park?', a: 'Winter installations on the Kinnekswiss have included an ice rink and the Wanterpark as part of the city\'s Winterlights season. The exact offer changes from year to year.' },
+        { q: 'Is the Wantermaart the ice rink?', a: 'No. The Wantermaart is on Place de la Constitution. For the rink, look for Wanterpark on the Kinnekswiss and use the Avenue Amélie entrance.' },
         { q: 'Can I still use the park during an event?', a: 'Yes, the paths and most of the grounds stay open, but the area used by the event — usually part of the Kinnekswiss — is closed while it is set up and running.' },
       ],
     },
     fr: {
       slug: 'events',
       meta: {
-        title: 'Événements du parc municipal de Luxembourg : Kinnekswiss Loves, Spillfest',
-        description:
-          'Les événements du parc municipal de Luxembourg : le programme estival Kinnekswiss Loves, le Spillfest, les concerts et les installations hivernales — dates et conseils pratiques.',
+        title: 'Wanterpark Luxembourg 2026–2027 et fêtes à la Kinnekswiss',
+        description: 'Patinoire du Wanterpark à Luxembourg, horaires des fêtes, accès en tram et marchés de Noël des Winterlights. Repérez la bonne place avant de partir.',
       },
       hero: {
-        title: 'Événements dans le parc',
-        subtitle: 'Kinnekswiss Loves, Spillfest, concerts et programme d\'hiver',
+        title: 'Le Wanterpark et les fêtes à la Kinnekswiss',
+        subtitle: 'Winterlights · Kinnekswiss Loves · Spillfest',
       },
       intro: [
         'Le parc municipal de Luxembourg est l\'un des principaux lieux d\'événements en plein air de la Ville de Luxembourg. La plupart se déroulent sur la Kinnekswiss, la grande pelouse centrale, qui se transforme selon la saison en scène, en cinéma ou en terrain de sport.',
@@ -739,6 +764,41 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
         { label: 'Dates', value: 'Publiées chaque année sur vdl.lu' },
       ],
       sections: [
+        {
+          id: 'wanterpark',
+          heading: 'Wanterpark 2026–2027 : patinoire et horaires des fêtes',
+          paragraphs: [
+            'Pour patiner en plein air, rendez-vous sur la Kinnekswiss, la grande pelouse du parc municipal de Luxembourg. Du 20 novembre 2026 au 3 janvier 2027, cinq chalets gourmands bordent la patinoire éphémère. Si une partie du groupe préfère rester au sec, donnez-vous rendez-vous sous le cœur lumineux de l’avenue Amélie.',
+            'Du dimanche au jeudi de 11 h à 21 h. Le vendredi et le samedi de 11 h à 22 h.',
+            'Les 24 et 31 décembre de 11 h à 18 h. Fermeture le 25 décembre.',
+            'Ces horaires sont ceux du site. En dehors des jours spéciaux, certains établissements peuvent prolonger le service d’une heure. Pour patiner, fiez-vous à l’heure de fermeture annoncée, même si les chalets servent encore.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/christmas-markets/wanterpark', label: 'Ville de Luxembourg : programme du Wanterpark' },
+            { href: '/kinnekswiss', label: 'La pelouse de la Kinnekswiss' },
+          ],
+        },
+        {
+          heading: 'À quel arrêt descendre pour la patinoire ?',
+          paragraphs: [
+            'Depuis la gare centrale, prenez le tram T1 vers le centre et restez à bord après Hamilius jusqu’à Theater. La Ville indique aussi Faïencerie (-INL) pour le tram et Fondation Pescatore pour le bus. Depuis le rond-point Schuman ou l’avenue de la Porte-Neuve, suivez les illuminations dans le parc.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/getting-winterlights-festival', label: 'Accès aux Winterlights' },
+          ],
+        },
+        {
+          heading: 'Quel marché de Noël choisir à Luxembourg ?',
+          paragraphs: [
+            'Pour les cadeaux, commencez par le Lëtzebuerger Chrëschtmaart, place d’Armes. Pour les manèges autour de la Gëlle Fra, choisissez le Wantermaart, place de la Constitution. L’arrêt Hamilius dessert les deux places. Si vous préférez patiner d’abord, continuez jusqu’à Theater et gardez les marchés pour le retour.',
+            'Près de la gare, le Niklosmaart se tient place de Paris. Les chalets du Sapin Royal proposent une pause gourmande place Émile Hamilius. Pour les ateliers des enfants, le Winterkids Village, place Guillaume II, suit son propre calendrier du 19 décembre 2026 au 4 janvier 2027. Il se termine un jour après la fermeture de la patinoire.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/christmas-markets', label: 'Les six sites' },
+            { href: '/nearby-attractions/place-darmes', label: 'La place d’Armes' },
+            { href: '/nearby-attractions/place-de-la-constitution', label: 'La place de la Constitution' },
+          ],
+        },
         {
           heading: 'Kinnekswiss Loves (été)',
           paragraphs: [
@@ -754,20 +814,12 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
           ],
         },
         {
-          heading: 'Hiver : patinoire et Wanterpark',
-          paragraphs: [
-            'En hiver, la même pelouse a accueilli des installations saisonnières : une patinoire, le Wanterpark et le programme plus large Winterlights qui traverse la ville autour des marchés de Noël. Le contenu varie d\'une année à l\'autre.',
-            'Ces événements hivernaux se terminent tôt dans la soirée et les allées peuvent être humides ou glacées : des chaussures adaptées sont utiles.',
-          ],
-        },
-        {
           heading: 'Conseils pratiques les jours d\'événement',
           paragraphs: [
             'Les jours d\'événement, le parc reste gratuit, mais il est bien plus fréquenté et la pelouse peut être fermée à l\'usage libre. La Ville conseille d\'arriver en transports publics, ce que le tram rend facile.',
           ],
           bullets: [
-            'Tram T1 jusqu\'à Hamilius ou Stäreplaz/Étoile — gratuit en 2e classe',
-            'Hamilius est le parking le plus proche ; la voirie est limitée',
+            'Wanterpark : tram T1 jusqu’à Theater ou Faïencerie',
             'Vérifiez les dates en cours sur vdl.lu avant de venir',
             'Une partie de la Kinnekswiss peut être clôturée pendant le montage',
             'Prévoyez de quoi vous asseoir si vous restez sur l\'herbe',
@@ -779,20 +831,19 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
         { q: 'Les événements du parc sont-ils gratuits ?', a: 'La plupart des programmations en plein air de la Ville sont gratuites, notamment Kinnekswiss Loves et le Spillfest. Certains concerts ou événements spéciaux peuvent être payants.' },
         { q: 'Quand a lieu Kinnekswiss Loves ?', a: 'Le programme se déroule pendant les mois d\'été, avec des dates annoncées chaque année par la Ville de Luxembourg. Consultez le programme en cours sur vdl.lu avant votre visite.' },
         { q: 'Qu\'est-ce que le Spillfest ?', a: 'Le Spillfest est la fête gratuite du jeu pour les enfants organisée par la Ville de Luxembourg sur la Kinnekswiss, avec jeux, ateliers et stands d\'activités pour les familles.' },
-        { q: 'Y a-t-il un marché de Noël ou une patinoire dans le parc ?', a: 'Les installations hivernales sur la Kinnekswiss ont compris une patinoire et le Wanterpark, dans le cadre de la saison Winterlights de la ville. L\'offre exacte change chaque année.' },
+        { q: 'La patinoire se trouve-t-elle au Wantermaart ?', a: 'Non, le Wantermaart se tient place de la Constitution. Pour patiner, rejoignez le Wanterpark sur la Kinnekswiss par l’entrée de l’avenue Amélie.' },
         { q: 'Peut-on profiter du parc pendant un événement ?', a: 'Oui, les allées et la majeure partie du parc restent ouvertes, mais la zone utilisée par la manifestation — généralement une partie de la Kinnekswiss — est fermée pendant le montage et l\'événement.' },
       ],
     },
     de: {
       slug: 'events',
       meta: {
-        title: 'Veranstaltungen im Stadtpark Luxemburg: Kinnekswiss Loves & Spillfest',
-        description:
-          'Veranstaltungen im Parc municipal de Luxembourg: das Sommerprogramm Kinnekswiss Loves, das Spillfest, Konzerte sowie Wintereisbahn und Wanterpark — mit Terminen und Tipps.',
+        title: 'Wanterpark Luxemburg 2026/27 und Feste auf der Kinnekswiss',
+        description: 'Öffnungszeiten der Eisbahn im Wanterpark über die Feiertage, Anfahrt mit der Tram und die Weihnachtsmärkte der Winterlights in Luxemburg im Überblick.',
       },
       hero: {
-        title: 'Veranstaltungen im Park',
-        subtitle: 'Kinnekswiss Loves, Spillfest, Konzerte und das Winterprogramm',
+        title: 'Wanterpark und Feste auf der Kinnekswiss',
+        subtitle: 'Winterlights · Kinnekswiss Loves · Spillfest',
       },
       intro: [
         'Der Parc municipal de Luxembourg ist einer der wichtigsten Orte der Stadt Luxemburg für Veranstaltungen im Freien. Die meisten finden auf der Kinnekswiss statt, der großen Wiese in der Mitte, die je nach Saison zur Bühne, zum Kino oder zum Spielfeld wird.',
@@ -805,6 +856,41 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
         { label: 'Termine', value: 'Jährlich auf vdl.lu veröffentlicht' },
       ],
       sections: [
+        {
+          id: 'wanterpark',
+          heading: 'Wanterpark 2026/27 – Eisbahn und Feiertage',
+          paragraphs: [
+            'Wer in Luxemburg unter freiem Himmel Schlittschuh laufen möchte, fährt zur Kinnekswiss im Stadtpark. Vom 20. November 2026 bis zum 3. Januar 2027 stehen neben der Eisbahn fünf Hütten mit Speisen und Getränken. Wenn nur ein Teil der Gruppe aufs Eis möchte, eignet sich das leuchtende Herz an der Avenue Amélie als Treffpunkt.',
+            'Sonntag bis Donnerstag von 11 bis 21 Uhr. Freitag und Samstag von 11 bis 22 Uhr.',
+            'Am 24. und 31. Dezember von 11 bis 18 Uhr. Am 25. Dezember geschlossen.',
+            'Diese Zeiten gelten für den Wanterpark. An regulären Abenden dürfen einzelne Betriebe eine Stunde länger öffnen. Planen Sie den Besuch der Eisbahn nach den angegebenen Zeiten, auch wenn die Hütten noch Getränke ausschenken.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/christmas-markets/wanterpark', label: 'Stadt Luxemburg – Programm im Wanterpark' },
+            { href: '/kinnekswiss', label: 'Die Kinnekswiss' },
+          ],
+        },
+        {
+          heading: 'Wo steige ich für die Eisbahn aus?',
+          paragraphs: [
+            'Nehmen Sie am Hauptbahnhof (Gare Centrale) die Tram T1 Richtung Innenstadt und fahren Sie über Hamilius hinaus bis Theater. Die Stadt nennt außerdem Faïencerie (-INL) für die Tram und Fondation Pescatore für den Bus. Vom Rond-Point Schuman oder der Avenue de la Porte-Neuve führt die Beleuchtung in den Park.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/getting-winterlights-festival', label: 'Anfahrt zu den Winterlights' },
+          ],
+        },
+        {
+          heading: 'Welcher Luxemburger Weihnachtsmarkt passt zu meinen Plänen?',
+          paragraphs: [
+            'Für Geschenke lohnt sich der Lëtzebuerger Chrëschtmaart auf der Place d’Armes. Die Fahrgeschäfte rund um die Gëlle Fra finden Sie auf dem Wantermaart auf der Place de la Constitution. Für beide Plätze steigen Sie an der Haltestelle Hamilius aus. Wer zuerst aufs Eis möchte, fährt bis Theater und besucht die Märkte auf dem Rückweg.',
+            'In Bahnhofsnähe liegt der Niklosmaart auf der Place de Paris. Für eine Stärkung bieten sich die Hütten am Sapin Royal auf der Place Émile Hamilius an. Für die Kinderworkshops im Winterkids Village auf der Place Guillaume II gelten eigene Termine vom 19. Dezember 2026 bis zum 4. Januar 2027. Am letzten Tag ist die Eislaufsaison schon vorbei.',
+          ],
+          links: [
+            { href: 'https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights/christmas-markets', label: 'Alle sechs Standorte' },
+            { href: '/nearby-attractions/place-darmes', label: 'Zur Place d’Armes' },
+            { href: '/nearby-attractions/place-de-la-constitution', label: 'Zur Place de la Constitution' },
+          ],
+        },
         {
           heading: 'Kinnekswiss Loves (Sommer)',
           paragraphs: [
@@ -820,20 +906,12 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
           ],
         },
         {
-          heading: 'Winter: Eisbahn und Wanterpark',
-          paragraphs: [
-            'Im Winter waren auf derselben Wiese saisonale Installationen zu Gast: eine Eisbahn, der Wanterpark und das stadtweite Programm Winterlights rund um die Weihnachtsmärkte. Inhalte ändern sich von Jahr zu Jahr.',
-            'Winterveranstaltungen enden früh am Abend, und die Wege können nass oder glatt sein — festes Schuhwerk hilft.',
-          ],
-        },
-        {
           heading: 'Praktisches für Veranstaltungstage',
           paragraphs: [
             'An Veranstaltungstagen bleibt der Park kostenlos, ist aber deutlich voller, und die Wiese kann für die freie Nutzung gesperrt sein. Die Stadt empfiehlt die Anreise mit dem öffentlichen Verkehr, und die Tram macht das einfach.',
           ],
           bullets: [
-            'Tram T1 bis Hamilius oder Stäreplaz/Étoile — in der 2. Klasse kostenlos',
-            'Hamilius ist das nächste Parkhaus; Parkplätze am Straßenrand sind knapp',
+            'Wanterpark – Tram T1 bis Theater oder Faïencerie',
             'Aktuelle Termine vor der Reise auf vdl.lu prüfen',
             'Teile der Kinnekswiss können während des Aufbaus abgesperrt sein',
             'Etwas zum Sitzen mitnehmen, wenn Sie auf dem Gras bleiben wollen',
@@ -845,7 +923,7 @@ export const TOPICS: Record<TopicSlug, Record<Locale, TopicContent>> = {
         { q: 'Sind die Veranstaltungen im Park kostenlos?', a: 'Die meisten Open-Air-Programme der Stadt sind kostenlos, darunter Kinnekswiss Loves und Spillfest. Einzelne Konzerte oder Sonderveranstaltungen können kostenpflichtig sein.' },
         { q: 'Wann findet Kinnekswiss Loves statt?', a: 'Das Programm läuft in den Sommermonaten; die Termine werden jedes Jahr von der Stadt Luxemburg bekannt gegeben. Prüfen Sie das aktuelle Programm auf vdl.lu.' },
         { q: 'Was ist das Spillfest?', a: 'Das Spillfest ist das kostenlose Kinderspielfest der Stadt Luxemburg auf der Kinnekswiss, mit Spielen, Werkstätten und Aktionsständen für Familien.' },
-        { q: 'Gibt es im Park einen Weihnachtsmarkt oder eine Eisbahn?', a: 'Winterliche Installationen auf der Kinnekswiss umfassten eine Eisbahn und den Wanterpark im Rahmen der Winterlights-Saison der Stadt. Das genaue Angebot ändert sich jährlich.' },
+        { q: 'Ist die Eisbahn auf dem Wantermaart?', a: 'Nein. Der Wantermaart liegt auf der Place de la Constitution. Zur Eisbahn im Wanterpark auf der Kinnekswiss gelangen Sie über den Eingang an der Avenue Amélie.' },
         { q: 'Kann ich den Park während einer Veranstaltung nutzen?', a: 'Ja, Wege und der Großteil der Anlage bleiben offen; nur der von der Veranstaltung genutzte Bereich — meist ein Teil der Kinnekswiss — ist während Aufbau und Durchführung gesperrt.' },
       ],
     },

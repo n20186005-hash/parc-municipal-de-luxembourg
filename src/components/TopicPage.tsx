@@ -78,6 +78,12 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
             </p>
           ))}
 
+          {(slug === 'kinnekswiss' || slug === 'events') && (
+            <a className="inline-block underline underline-offset-4 py-2" href={slug === 'events' ? '#wanterpark' : localPath(locale, '/events#wanterpark')}>
+              {getTopic('events', locale).sections.find(section => section.id === 'wanterpark')?.heading}
+            </a>
+          )}
+
           {photoNumber && (
             <figure className="my-8">
               <img src={`/gallery/images%20(${photoNumber}).jpg`} alt={tGallery(`captions.${photoNumber - 1}`)} loading="lazy" className="w-full max-h-96 object-cover rounded-xl" />
@@ -102,7 +108,7 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
             <section className="my-8 space-y-2" style={{ color: 'var(--text-secondary)' }}>
               <h2 className="font-display text-2xl font-semibold" style={{ color: 'var(--text-primary)' }}>{copy.about}</h2>
               <p><a href="https://www.vdl.lu/en/visiting/leisure-and-nature-activities/service-parcs" className="underline">{copy.parkTeam}</a></p>
-              <p>{copy.parkTravel}</p>
+              {slug !== 'events' && <p>{copy.parkTravel}</p>}
               {slug !== 'playground' && (
                 <p className="text-sm">
                   <a href={ATTRACTION.mapsUrl} className="underline">{ATTRACTION.name}</a> · {parkRating}/5 ({parkReviewCount}) · Google Maps · {ratingMonth}
@@ -125,7 +131,7 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
           </dl>
 
           {content.sections.map((section) => (
-            <section key={section.heading} className="mb-10">
+            <section key={section.heading} id={section.id} className="mb-10 scroll-mt-28">
               <h2
                 className="font-display text-2xl sm:text-3xl font-semibold mb-4"
                 style={{ color: 'var(--text-primary)' }}
@@ -136,6 +142,11 @@ export default function TopicPage({ slug }: { slug: TopicSlug }) {
                 <p key={i} className="leading-relaxed mb-3" style={{ color: 'var(--text-secondary)' }}>
                   {paragraph}
                 </p>
+              ))}
+              {section.links?.map(({ href, label }) => (
+                <a key={href} className="block w-fit py-2 underline underline-offset-4" href={href.startsWith('/') ? localPath(locale, href) : href}>
+                  {label}
+                </a>
               ))}
               {section.bullets ? (
                 <ul className="space-y-2 mt-3">
